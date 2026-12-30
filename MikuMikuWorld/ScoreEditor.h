@@ -1,6 +1,7 @@
 #include "ScoreEditorWindows.h"
 #include "ScorePreviewWindow.h"
 #include "SonolusImporter.h"
+#include "TimingEditorWindow.h"
 
 namespace MikuMikuWorld
 {
@@ -26,6 +27,7 @@ namespace MikuMikuWorld
 		CopyHistoryWindow copyHistoryWindow{};
 		ScorePreviewWindow previewWindow{};
 		SonolusImporter sonolusImporter{};
+		TimingEditorWindow timingEditorWindow{};
 		Stopwatch autoSaveTimer;
 		std::string autoSavePath;
 		bool showImGuiDemoWindow;

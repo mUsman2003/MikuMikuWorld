@@ -1,135 +1,135 @@
 # code: ja
 # key, value
 
-language_name, æ—¥æœ¬èªž
-translator, åç„¡ã—ï½¡ï¼ˆ@sevenc_nanashi@voskey.icalo.netï¼‰
+language_name, 日本語
+translator, 名無し｡（@sevenc_nanashi@voskey.icalo.net）
 # menu bar
-file, ãƒ•ã‚¡ã‚¤ãƒ«
-new, æ–°è¦
-open, é–‹ã
-open_recent, æœ€è¿‘ä½¿ç”¨ã—ãŸé …ç›®ã‚’é–‹ã
-clear, ã‚¯ãƒªã‚¢
-save, ä¿å­˜
-save_as, åˆ¥åã§ä¿å­˜
-exit, çµ‚äº†
-edit, ç·¨é›†
-undo, å…ƒã«æˆ»ã™
-redo, ã‚„ã‚Šç›´ã™
-select_all, å…¨ã¦é¸æŠž
-view, è¡¨ç¤º
-settings, è¨­å®š
-window, ã‚¦ã‚£ãƒ³ãƒ‰ã‚¦
-vsync, VSyncï¼ˆåž‚ç›´åŒæœŸï¼‰
-show_fps, FPSæƒ…å ±ã‚’è¡¨ç¤º
-debug, ãƒ‡ãƒãƒƒã‚°
-create_auto_save, ã‚ªãƒ¼ãƒˆã‚»ãƒ¼ãƒ–ã‚’å®Ÿè¡Œ
-help, ãƒ˜ãƒ«ãƒ—
-about, æ¦‚è¦
+file, ファイル
+new, 新規
+open, 開く
+open_recent, 最近使用した項目を開く
+clear, クリア
+save, 保存
+save_as, 別名で保存
+exit, 終了
+edit, 編集
+undo, 元に戻す
+redo, やり直す
+select_all, 全て選択
+view, 表示
+settings, 設定
+window, ウィンドウ
+vsync, VSync（垂直同期）
+show_fps, FPS情報を表示
+debug, デバッグ
+create_auto_save, オートセーブを実行
+help, ヘルプ
+about, 概要
 
 # dialogs
-file_not_found, ãƒ•ã‚¡ã‚¤ãƒ«ãŒè¦‹ã¤ã‹ã‚Œã¾ã›ã‚“
-file_not_found_msg1, ãƒ•ã‚¡ã‚¤ãƒ«
-file_not_found_msg2, ãŒè¦‹ã¤ã‹ã‚Œã¾ã›ã‚“
-remove_recent_file_not_found, æœ€è¿‘ä½¿ç”¨ã—ãŸé …ç›®ã‹ã‚‰å‰Šé™¤ã—ã¾ã™ã‹ï¼Ÿ
-yes, ã¯ã„
-no, ã„ã„ãˆ
-unsaved_changes, æœ€å¾Œã®ä¿å­˜ã‹ã‚‰è­œé¢ãŒå¤‰æ›´ã•ã‚Œã¦ã„ã¾ã™ï¼
-ask_save, è­œé¢ã‚’ä¿å­˜ã—ã¾ã™ã‹ï¼Ÿ
-warn_unsaved, ä¿å­˜ã•ã‚Œã¦ã„ãªã„å¤‰æ›´ã¯å¤±ã‚ã‚Œã¾ã™ã€‚
-save_changes, ä¿å­˜ã™ã‚‹
-discard_changes, ä¿å­˜ã—ãªã„
-score_file, è­œé¢ãƒ•ã‚¡ã‚¤ãƒ«
-error, ã‚¨ãƒ©ãƒ¼
-error_load_score_file, è­œé¢ãƒ•ã‚¡ã‚¤ãƒ«ã®èª­ã¿è¾¼ã¿ä¸­ã«ã‚¨ãƒ©ãƒ¼ãŒç™ºç”Ÿã—ã¾ã—ãŸ
-error_load_music_file, éŸ³æ¥½ãƒ•ã‚¡ã‚¤ãƒ«ã®èª­ã¿è¾¼ã¿ã«å¤±æ•—ã—ã¾ã—ãŸ
-cancel, ã‚­ãƒ£ãƒ³ã‚»ãƒ«
-general, ä¸€èˆ¬
-key_config, ã‚­ãƒ¼ã‚³ãƒ³ãƒ•ã‚£ã‚°
-language, è¨€èªž
-auto, è‡ªå‹•
-auto_save, ã‚ªãƒ¼ãƒˆã‚»ãƒ¼ãƒ–
-auto_save_enable, ã‚ªãƒ¼ãƒˆã‚»ãƒ¼ãƒ–
-auto_save_interval, ã‚ªãƒ¼ãƒˆã‚»ãƒ¼ãƒ–ã®é–“éš”ï¼ˆåˆ†ï¼‰
-auto_save_count, ã‚ªãƒ¼ãƒˆã‚»ãƒ¼ãƒ–ã®æœ€å¤§ä¿å­˜æ•°
-accent_color, ã‚¢ã‚¯ã‚»ãƒ³ãƒˆè‰²
-accent_color_help, é©ç”¨ã™ã‚‹ã‚¢ã‚¯ã‚»ãƒ³ãƒˆè‰²ã‚’é¸æŠžã—ã¦ä¸‹ã•ã„ã€‚ä¸€ç•ªå·¦ã®è‰²ã¯ä¸‹ã®è¨­å®šã‹ã‚‰ã‚«ã‚¹ã‚¿ãƒžã‚¤ã‚ºã§ãã¾ã™ã€‚
-select_accent_color, ã‚«ã‚¹ã‚¿ãƒ è‰²
+file_not_found, ファイルが見つかれません
+file_not_found_msg1, ファイル
+file_not_found_msg2, が見つかれません
+remove_recent_file_not_found, 最近使用した項目から削除しますか？
+yes, はい
+no, いいえ
+unsaved_changes, 最後の保存から譜面が変更されています！
+ask_save, 譜面を保存しますか？
+warn_unsaved, 保存されていない変更は失われます。
+save_changes, 保存する
+discard_changes, 保存しない
+score_file, 譜面ファイル
+error, エラー
+error_load_score_file, 譜面ファイルの読み込み中にエラーが発生しました
+error_load_music_file, 音楽ファイルの読み込みに失敗しました
+cancel, キャンセル
+general, 一般
+key_config, キーコンフィグ
+language, 言語
+auto, 自動
+auto_save, オートセーブ
+auto_save_enable, オートセーブ
+auto_save_interval, オートセーブの間隔（分）
+auto_save_count, オートセーブの最大保存数
+accent_color, アクセント色
+accent_color_help, 適用するアクセント色を選択して下さい。一番左の色は下の設定からカスタマイズできます。
+select_accent_color, カスタム色
 select_lane_color,Select a lane color.
 select_sublane_color,Select a sublane color.
 select_mainlane_color,Select a main lane color.
 select_measure_and_beat_color,Select a measure/beat color.
 select_divider_color,Select a divider color.
 select_waveform_color,Select a waveform color.
-display_mode, è¡¨ç¤º
-theme, ãƒ†ãƒ¼ãƒž
-base_theme, åŸºæœ¬ãƒ†ãƒ¼ãƒž
-theme_light, ãƒ©ã‚¤ãƒˆ
-theme_dark, ãƒ€ãƒ¼ã‚¯
-custom_color, ã‚«ã‚¹ã‚¿ãƒ è‰²
-timeline, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³
-match_notes_size_to_timeline, ãƒŽãƒ¼ãƒ„ã®é«˜ã•ã‚’ãƒ¬ãƒ¼ãƒ³ã®å¹…ã«åˆã‚ã›ã‚‹
-lane_width, ãƒ¬ãƒ¼ãƒ³ã®å¹…
-notes_height, ãƒŽãƒ¼ãƒ„ã®é«˜ã•
-scrolling, ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«
-scroll_speed_normal, ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«é€Ÿåº¦
-scroll_speed_shift, ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«é€Ÿåº¦ã€€ã€ŒShiftã€
-use_smooth_scroll, ã‚¹ãƒ ãƒ¼ã‚ºã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«
-smooth_scroll_time, ã‚¹ãƒ ãƒ¼ã‚ºã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã®æ™‚é–“
-return_to_last_tick, å…ƒã®ä½ç½®æˆ»ã‚‹,
-cursor_auto_scroll, è‡ªå‹•ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«,
-cursor_auto_scroll_amount, è‡ªå‹•ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«é‡
-background, èƒŒæ™¯
-background_image, èƒŒæ™¯ç”»åƒ
-draw_background, èƒŒæ™¯ç”»åƒã‚’æã
-background_brightnes, èƒŒæ™¯ã®æ˜Žã‚‹ã•
-lanes_opacity, ãƒ¬ãƒ¼ãƒ³ã®ä¸é€æ˜Žåº¦
+display_mode, 表示
+theme, テーマ
+base_theme, 基本テーマ
+theme_light, ライト
+theme_dark, ダーク
+custom_color, カスタム色
+timeline, タイムライン
+match_notes_size_to_timeline, ノーツの高さをレーンの幅に合わせる
+lane_width, レーンの幅
+notes_height, ノーツの高さ
+scrolling, スクロール
+scroll_speed_normal, スクロール速度
+scroll_speed_shift, スクロール速度　「Shift」
+use_smooth_scroll, スムーズスクロール
+smooth_scroll_time, スムーズスクロールの時間
+return_to_last_tick, 元の位置戻る,
+cursor_auto_scroll, 自動スクロール,
+cursor_auto_scroll_amount, 自動スクロール量
+background, 背景
+background_image, 背景画像
+draw_background, 背景画像を描く
+background_brightnes, 背景の明るさ
+lanes_opacity, レーンの不透明度
 waveform_opacity,Waveform Opacity
-video, ç”»é¢
-vsync_enable, VSyncï¼ˆåž‚ç›´åŒæœŸï¼‰
-notes_se, ãƒŽãƒ¼ãƒ„ã®SE
-noteskin, ãƒŽãƒ¼ãƒ„ã‚¹ã‚­ãƒ³
-show_tick_in_properties, ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£ã«Tickã‚’è¡¨ç¤º
+video, 画面
+vsync_enable, VSync（垂直同期）
+notes_se, ノーツのSE
+noteskin, ノーツスキン
+show_tick_in_properties, プロパティにTickを表示
 hold_extension,Hold Extension
 hold_extension_max_measure_count,Max Distance for Extension
 hold_extension_beat_weight,Beat Distance Weight
 hold_extension_lane_weight,Lane Distance Weight
 hold_mid_npm_weight,Mid Ticks Difficulty Weight
-translation_by, ç¿»è¨³ï¼š%s
+translation_by, 翻訳：%s
 
 # score editor
-options, ã‚ªãƒ—ã‚·ãƒ§ãƒ³
-chart_properties, è­œé¢ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£
-note_properties, ãƒŽãƒ¼ãƒ„ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£
-notes_timeline, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³
-select, é¸æŠž
-tap, ã‚¿ãƒƒãƒ—
-hold_start, ã‚¹ãƒ©ã‚¤ãƒ‰
-hold_step, ã‚¹ãƒ©ã‚¤ãƒ‰ä¸­ç¶™ç‚¹
-flick, ãƒ•ãƒªãƒƒã‚¯
+options, オプション
+chart_properties, 譜面プロパティ
+note_properties, ノーツプロパティ
+notes_timeline, タイムライン
+select, 選択
+tap, タップ
+hold_start, スライド
+hold_step, スライド中継点
+flick, フリック
 flick_up,Flick Up
 flick_down,Flick Down
 flick_left,Flick Left
 flick_right,Flick Right
 bpm, BPM
-time_signature, æ‹å­
-none, ç„¡ã—
-default, é€šå¸¸
-left, å·¦
-right, å³
+time_signature, 拍子
+none, 無し
+default, 通常
+left, 左
+right, 右
 up,Up
 down,Down
-normal, é€šå¸¸
-hidden, ä¸å¯è¦–
-skip, ç„¡è¦–
-linear, ç›´ç·š
-delete, å‰Šé™¤
-copy, ã‚³ãƒ”ãƒ¼
-cut, åˆ‡ã‚Šå–ã‚Š
-paste, ãƒšãƒ¼ã‚¹ãƒˆ
-flip_paste, åè»¢ãƒšãƒ¼ã‚¹ãƒˆ
-duplicate, è¤‡è£½
-flip_duplicate, è¤‡è£½+åè»¢
-flip, åè»¢
+normal, 通常
+hidden, 不可視
+skip, 無視
+linear, 直線
+delete, 削除
+copy, コピー
+cut, 切り取り
+paste, ペースト
+flip_paste, 反転ペースト
+duplicate, 複製
+flip_duplicate, 複製+反転
+flip, 反転
 mirror,Mirror
 clamp,Clamp
 spread,Spread
@@ -138,131 +138,131 @@ group,Group
 ungroup,Ungroup
 double_bpm,Double BPM/Stretch Timeline
 halve_bpm,Halve BPM/Compress Timeline
-shrink_down, ç¸®ã‚ã‚‹ï¼ˆæœ€åˆã«åˆã‚ã›ã‚‹ï¼‰
-shrink_up, ç¸®ã‚ã‚‹ï¼ˆæœ€å¾Œã«åˆã‚ã›ã‚‹ï¼‰
-connect_holds, é€£çµ
-split_hold, åˆ‡æ–­
-lerp_speed_changes, ãƒã‚¤ã‚¹ãƒ”ãƒ¼ãƒ‰ã‚’è£œé–“
-repeat_hold_mids, ä¸­ç¶™ç‚¹ã‚’ç¹°ã‚Šè¿”ã™
-flick_type, ãƒ•ãƒªãƒƒã‚¯ã®æ–¹å‘
-hold_type, ã‚¹ãƒ©ã‚¤ãƒ‰ã®ç¨®é¡ž
-metadata, æƒ…å ±
-title, ã‚¿ã‚¤ãƒˆãƒ«
-designer, è­œé¢ä½œè€…
-artist, ã‚¢ãƒ¼ãƒ†ã‚£ã‚¹ãƒˆ
-jacket, ã‚¸ãƒ£ã‚±ãƒƒãƒˆ
-audio, éŸ³æº
-music_file, éŸ³æºãƒ•ã‚¡ã‚¤ãƒ«
-music_offset, ã‚ªãƒ•ã‚»ãƒƒãƒˆ
-volume_master, å…¨ä½“éŸ³é‡
-volume_bgm, BGMéŸ³é‡
-volume_se, SEéŸ³é‡
+shrink_down, 縮める（最初に合わせる）
+shrink_up, 縮める（最後に合わせる）
+connect_holds, 連結
+split_hold, 切断
+lerp_speed_changes, ハイスピードを補間
+repeat_hold_mids, 中継点を繰り返す
+flick_type, フリックの方向
+hold_type, スライドの種類
+metadata, 情報
+title, タイトル
+designer, 譜面作者
+artist, アーティスト
+jacket, ジャケット
+audio, 音源
+music_file, 音源ファイル
+music_offset, オフセット
+volume_master, 全体音量
+volume_bgm, BGM音量
+volume_se, SE音量
 life,Hitpoints
-statistics, çµ±è¨ˆ
-taps, ã‚¿ãƒƒãƒ—
-flicks, ãƒ•ãƒªãƒƒã‚¯
-holds, ã‚¹ãƒ©ã‚¤ãƒ‰
-steps, ã‚¹ãƒ©ã‚¤ãƒ‰ä¸­ç¶™ç‚¹
-total, åˆè¨ˆ
-combo, ã‚³ãƒ³ãƒœ
+statistics, 統計
+taps, タップ
+flicks, フリック
+holds, スライド
+steps, スライド中継点
+total, 合計
+combo, コンボ
 notes_per_minute,Notes per Minute
 notes_per_second,Notes per Second
 average_difficulty,Average Difficulty
 hardest_segment,Hardest Segment
 easiest_segment,Easiest Segment
-goto_measure, å°ç¯€ã«ç§»å‹•
-division, %dåˆ†éŸ³ç¬¦
-division_affix, %dåˆ†éŸ³ç¬¦
-custom, ã‚«ã‚¹ã‚¿ãƒ ï¼š
-custom_division, ã‚«ã‚¹ã‚¿ãƒ åˆ†å‰²
-snap_mode, ã‚¹ãƒŠãƒƒãƒ—
-snap_mode_relative, ç›¸å¯¾ã‚¹ãƒŠãƒƒãƒ—
-snap_mode_absolute, çµ¶å¯¾ã‚¹ãƒŠãƒƒãƒ—
-snap_mode_individual_absolute, å€‹åˆ¥çµ¶å¯¾ã‚¹ãƒŠãƒƒãƒ—
-zoom, ã‚ºãƒ¼ãƒ 
-show_step_outlines, ä¸­ç¶™ç‚¹ã«æž ç·šã‚’è¡¨ç¤º
-draw_waveform, æ³¢å½¢ã‚’è¡¨ç¤º
+goto_measure, 小節に移動
+division, %d分音符
+division_affix, %d分音符
+custom, カスタム：
+custom_division, カスタム分割
+snap_mode, スナップ
+snap_mode_relative, 相対スナップ
+snap_mode_absolute, 絶対スナップ
+snap_mode_individual_absolute, 個別絶対スナップ
+zoom, ズーム
+show_step_outlines, 中継点に枠線を表示
+draw_waveform, 波形を表示
 draw_hitboxes,Show Timing And Hitbox For Selected Notes
 draw_note_overlap_glow,Highlight Overlapping Notes
-edit_bpm, BPMã‚’ç·¨é›†
+edit_bpm, BPMを編集
 tick, Tick
-remove, å‰Šé™¤
-edit_time_signature, æ‹å­ã‚’ç·¨é›†
-measure, å°ç¯€
-speed_change, ãƒã‚¤ã‚¹ãƒ”ãƒ¼ãƒ‰
-speed_changes, ãƒã‚¤ã‚¹ãƒ”ãƒ¼ãƒ‰
-edit_speed_change, ãƒã‚¤ã‚¹ãƒ”ãƒ¼ãƒ‰ã‚’ç·¨é›†
-speed_change_speed, ãƒã‚¤ã‚¹ãƒ”ãƒ¼ãƒ‰é€Ÿåº¦
-layer, ãƒ¬ã‚¤ãƒ¤ãƒ¼
-edit_event,ã€€ã‚¤ãƒ™ãƒ³ãƒˆã‚’ç·¨é›†
-beat, æ‹
-lane, ãƒ¬ãƒ¼ãƒ³
-width, å¹…
-advanced, é«˜åº¦
-note_properties_note, ãƒŽãƒ¼ãƒ„
-note_properties_speed_change, ãƒã‚¤ã‚¹ãƒ”ãƒ¼ãƒ‰
-note_properties_hold_note, ã‚¹ãƒ©ã‚¤ãƒ‰
-note_properties_not_selected, ãƒŽãƒ¼ãƒ„ã€ã¾ãŸã¯ãƒã‚¤ã‚¹ãƒ”ãƒ¼ãƒ‰ã‚’é¸æŠžã—ã¦ãã ã•ã„ã€‚
-note_properties_many_hold_notes, è¤‡æ•°ã®ã‚¹ãƒ©ã‚¤ãƒ‰ãŒé¸æŠžã•ã‚Œã¦ã„ã¾ã™ã€‚
-translated_by, ç¿»è¨³ï¼š%s
-zoom_tooltip,Ctrl+ã‚¯ãƒªãƒƒã‚¯ã§å€¤ã‚’ç·¨é›†
+remove, 削除
+edit_time_signature, 拍子を編集
+measure, 小節
+speed_change, ハイスピード
+speed_changes, ハイスピード
+edit_speed_change, ハイスピードを編集
+speed_change_speed, ハイスピード速度
+layer, レイヤー
+edit_event,　イベントを編集
+beat, 拍
+lane, レーン
+width, 幅
+advanced, 高度
+note_properties_note, ノーツ
+note_properties_speed_change, ハイスピード
+note_properties_hold_note, スライド
+note_properties_not_selected, ノーツ、またはハイスピードを選択してください。
+note_properties_many_hold_notes, 複数のスライドが選択されています。
+translated_by, 翻訳：%s
+zoom_tooltip,Ctrl+クリックで値を編集
 shorten_early_window,Shorten Early Window
 perfect,Perfect
 great,Great
 good,Good
 
 # preset manager
-presets, ãƒ—ãƒªã‚»ãƒƒãƒˆ
-no_presets, ãƒ—ãƒªã‚»ãƒƒãƒˆã¯ç™»éŒ²ã•ã‚Œã¦ã„ã¾ã›ã‚“ã€‚
-name, åå‰
-description, èª¬æ˜Ž
-create_preset, ãƒ—ãƒªã‚»ãƒƒãƒˆã‚’ç™»éŒ²
-search, æ¤œç´¢
-confirm, æ±ºå®š
+presets, プリセット
+no_presets, プリセットは登録されていません。
+name, 名前
+description, 説明
+create_preset, プリセットを登録
+search, 検索
+confirm, 決定
 
 # layer manager
-layers, ãƒ¬ã‚¤ãƒ¤ãƒ¼
-name, åå‰
+layers, レイヤー
+name, 名前
 note_speed,Note speed
-create_layer, ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚’ä½œæˆ
-confirm, æ±ºå®š
-show_all_layers, å…¨ã¦ã®ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚’è¡¨ç¤º
+create_layer, レイヤーを作成
+confirm, 決定
+show_all_layers, 全てのレイヤーを表示
 layer_properties,Layer Properties
-layer_up, ä¸Šã«ç§»å‹•
-layer_down, ä¸‹ã«ç§»å‹•
-layer_merge, ä¸€ã¤ä¸‹ã¨çµåˆ
-layer_delete, å‰Šé™¤
-layer_hide, éžè¡¨ç¤º
-layer_show, è¡¨ç¤º
+layer_up, 上に移動
+layer_down, 下に移動
+layer_merge, 一つ下と結合
+layer_delete, 削除
+layer_hide, 非表示
+layer_show, 表示
 
 # waypoint manager
-waypoints,ã—ãŠã‚Š
-create_waypoint,ã—ãŠã‚Šã‚’ä½œæˆ
-edit_waypoint,ã—ãŠã‚Šã‚’ç·¨é›†
-waypoint_name,åå‰
+waypoints,しおり
+create_waypoint,しおりを作成
+edit_waypoint,しおりを編集
+waypoint_name,名前
 
 # commands
-action, ã‚³ãƒžãƒ³ãƒ‰
-keys, ã‚­ãƒ¼
-add, è¿½åŠ 
-cmd_key_listen, å…¥åŠ›å¾…ã¡ä¸­
-new_chart, æ–°è¦
-toggle_playback, å†ç”Ÿ/ä¸€æ™‚åœæ­¢
-cancel_paste, ãƒšãƒ¼ã‚¹ãƒˆã‚’ã‚­ãƒ£ãƒ³ã‚»ãƒ«
-stop, åœæ­¢
-previous_tick, å…ƒã®æ‹å­
-next_tick, æ¬¡ã®æ‹å­
-timeline_select, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³ã€Œé¸æŠžã€
-timeline_tap, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³ã€Œã‚¿ãƒƒãƒ—ã€
-timeline_hold, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³ã€Œã‚¹ãƒ©ã‚¤ãƒ‰ã€
-timeline_hold_step, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³ã€Œã‚¹ãƒ©ã‚¤ãƒ‰ä¸­ç¶™ç‚¹ã€
+action, コマンド
+keys, キー
+add, 追加
+cmd_key_listen, 入力待ち中
+new_chart, 新規
+toggle_playback, 再生/一時停止
+cancel_paste, ペーストをキャンセル
+stop, 停止
+previous_tick, 元の拍子
+next_tick, 次の拍子
+timeline_select, タイムライン「選択」
+timeline_tap, タイムライン「タップ」
+timeline_hold, タイムライン「スライド」
+timeline_hold_step, タイムライン「スライド中継点」
 timeline_flick_left,Timeline - Insert Flick Left
 timeline_flick_right,Timeline - Insert Flick Right
 timeline_flick_up,Timeline - Insert Flick Up
 timeline_flick_down,Timeline - Insert Flick Down
-timeline_bpm, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³ã€ŒBPMã€
-timeline_time_signature, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³ã€Œæ‹å­ã€
-timeline_speed_change, ã‚¿ã‚¤ãƒ ãƒ©ã‚¤ãƒ³ã€Œãƒã‚¤ã‚¹ãƒ”ãƒ¼ãƒ‰ã€
+timeline_bpm, タイムライン「BPM」
+timeline_time_signature, タイムライン「拍子」
+timeline_speed_change, タイムライン「ハイスピード」
 make_flick_left,Timeline - Make note a flick left
 make_flick_right,Timeline - Make note a flick right
 make_flick_up,Timeline - Make note a flick up
@@ -280,13 +280,13 @@ speed_change_bi,Increase speed change by 1
 speed_change_bd,Decrease speed change by 1
 speed_change_si,Increase speed change by 0.1
 speed_change_sd,Decrease speed change by 0.1
-zoom_in, ã‚ºãƒ¼ãƒ ã‚¤ãƒ³
-zoom_out, ã‚ºãƒ¼ãƒ ã‚¢ã‚¦ãƒˆ
-toggle_show_all_layers,å…¨ã¦ã®ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚’è¡¨ç¤º
-quantize,ã‚¯ã‚©ãƒ³ã‚¿ã‚¤ã‚º
-estimate_bpm,BPMã‚’æŽ¨å®š
-theoretical_bpm,ç†è«–ä¸Šã®BPM
-beats,æ‹æ•°
+zoom_in, ズームイン
+zoom_out, ズームアウト
+toggle_show_all_layers,全てのレイヤーを表示
+quantize,クォンタイズ
+estimate_bpm,BPMを推定
+theoretical_bpm,理論上のBPM
+beats,拍数
 speed_changes_only,Speed Changes
 time_skips,Timeskips
 note_hiders,Note Hiders

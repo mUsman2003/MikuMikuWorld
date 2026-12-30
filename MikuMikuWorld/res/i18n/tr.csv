@@ -7,21 +7,21 @@ translator, sctech-tr
 # menu bar
 file, Dosya
 new, Yeni
-open, AÃ§
-open_recent, Yakin zamanda dÃ¼zenlenmis dosyayi aÃ§
+open, Aç
+open_recent, Yakin zamanda düzenlenmis dosyayi aç
 clear, Temizle
 save, Kaydet
 save_as, Farkli Kaydet
-exit, Ã‡ik
-edit, DÃ¼zenle
+exit, Çik
+edit, Düzenle
 undo, Geri al
 redo, Ileri al
-select_all, Hepsini seÃ§
-view, GÃ¶rÃ¼ntÃ¼le
+select_all, Hepsini seç
+view, Görüntüle
 settings, Ayarlar
 window, Pencere
 vsync, VSync
-show_fps, FPS'i gÃ¶ster
+show_fps, FPS'i göster
 debug, Hata ayiklama
 create_auto_save, Otomatik kaydet
 help, Yardim
@@ -31,7 +31,7 @@ about, Hakkinda
 file_not_found, Dosya bulunamadi
 file_not_found_msg1, Dosya
 file_not_found_msg2, bulunamadi
-remove_recent_file_not_found, En son aÃ§ilanlar listesinden kaldirmak istiyor musunuz?
+remove_recent_file_not_found, En son açilanlar listesinden kaldirmak istiyor musunuz?
 yes, Evet
 no, Hayir
 unsaved_changes, Kaydedilmemis degisiklikler
@@ -42,65 +42,65 @@ discard_changes, Degisiklikleri saklama
 score_file, Puan dosyasi
 error, Hata
 error_load_score_file, Puan dosyasini okurken bir hata olustu
-error_load_music_file, MÃ¼zik dosyasi aÃ§ilamiyor
+error_load_music_file, Müzik dosyasi açilamiyor
 cancel, Iptal
 general, Genel
 key_config, Tus konfigurasyonu
 language, Lisan
 auto, Otomatik
 auto_save, Otomatik kayit
-auto_save_enable, Otomatik kayit aÃ§ildi
+auto_save_enable, Otomatik kayit açildi
 auto_save_interval, Otomatik kayit arasi (dk)
 auto_save_count, Maksimum otomatik kayit limiti
 accent_color, Vurgu rengi
-accent_color_help, Bir vurgu rengi seÃ§in. Ilk slot asagidaki renk kontrollerinden Ã¶zellestirilebilir.
-select_accent_color, Bir vurgu rengi seÃ§in.
+accent_color_help, Bir vurgu rengi seçin. Ilk slot asagidaki renk kontrollerinden özellestirilebilir.
+select_accent_color, Bir vurgu rengi seçin.
 select_lane_color,Select a lane color.
 select_sublane_color,Select a sublane color.
 select_mainlane_color,Select a main lane color.
 select_measure_and_beat_color,Select a measure/beat color.
 select_divider_color,Select a divider color.
 select_waveform_color,Select a waveform color.
-display_mode, GÃ¶rÃ¼nÃ¼m modu
+display_mode, Görünüm modu
 theme, Tema
 base_theme, Temel tema
-theme_light, AÃ§ik
+theme_light, Açik
 theme_dark, Koyu
-custom_color, Ã–zel renk
-timeline, Zaman Ã§izelgesi
-match_notes_size_to_timeline, Not boyutunu zaman Ã§izelgesinin genisligine gÃ¶re eslestir
+custom_color, Özel renk
+timeline, Zaman çizelgesi
+match_notes_size_to_timeline, Not boyutunu zaman çizelgesinin genisligine göre eslestir
 lane_width, Yol genisligi
-notes_height, Not yÃ¼ksekligi
+notes_height, Not yüksekligi
 scrolling, Kaydirma
 scroll_speed_normal, Kaydirma Hizi
 scroll_speed_shift, Kaydirma Hizi (Shift)
 use_smooth_scroll, Yumusak kaydirmayi kullan
-smooth_scroll_time, Yumusak kaydirma sÃ¼resi
-return_to_last_tick, Duraklatildiginda Son Tikiye DÃ¶n
-cursor_auto_scroll, ImleÃ§ Otomatik Kaydirma
-cursor_auto_scroll_amount, ImleÃ§ Otomatik Kaydirma YÃ¼zdesi
+smooth_scroll_time, Yumusak kaydirma süresi
+return_to_last_tick, Duraklatildiginda Son Tikiye Dön
+cursor_auto_scroll, Imleç Otomatik Kaydirma
+cursor_auto_scroll_amount, Imleç Otomatik Kaydirma Yüzdesi
 background, Arka plan
 background_image, Arka plan resmi
-draw_background, Arka plan resmini Ã§iz
+draw_background, Arka plan resmini çiz
 background_brightnes, Arka Plan Parlakligi
 lanes_opacity, Yol Opakligi
 waveform_opacity,Waveform Opacity
 video, Video
 notes_se, Not SE
-show_tick_in_properties, Not Ã–zellikleri Penceresinde Tik GÃ¶ster
+show_tick_in_properties, Not Özellikleri Penceresinde Tik Göster
 hold_extension,Hold Extension
 hold_extension_max_measure_count,Max Distance for Extension
 hold_extension_beat_weight,Beat Distance Weight
 hold_extension_lane_weight,Lane Distance Weight
 hold_mid_npm_weight,Mid Ticks Difficulty Weight
-translation_by, Ã‡eviren: %s
+translation_by, Çeviren: %s
 
 # score editor
-options, SeÃ§enekler
-chart_properties, Grafik Ã–zellikleri
-note_properties, Nota Ã–zellikleri
-notes_timeline, Notalar Zaman Ã‡izelgesi
-select, SeÃ§
+options, Seçenekler
+chart_properties, Grafik Özellikleri
+note_properties, Nota Özellikleri
+notes_timeline, Notalar Zaman Çizelgesi
+select, Seç
 tap, Dokun
 hold_start, Basili Tut
 hold_step, Ortasina Basili Tut
@@ -125,10 +125,10 @@ delete, Sil
 copy, Kopyala
 cut, Kes
 paste, Yapistir
-flip_paste, Ã‡evir ve Yapistir
+flip_paste, Çevir ve Yapistir
 duplicate, Kopyasini Olustur
-flip_duplicate, Ã‡evir ve Kopyasini Olustur
-flip, Ã‡evir
+flip_duplicate, Çevir ve Kopyasini Olustur
+flip, Çevir
 mirror,Mirror
 clamp,Clamp
 spread,Spread
@@ -137,22 +137,22 @@ group,Group
 ungroup,Ungroup
 double_bpm,Double BPM/Stretch Timeline
 halve_bpm,Halve BPM/Compress Timeline
-shrink_down, KÃ¼Ã§Ã¼lt
-shrink_up, BÃ¼yÃ¼t
+shrink_down, Küçült
+shrink_up, Büyüt
 connect_holds, Basili Tutma Bagla
-split_hold, Basili Tutmayi BÃ¶l
+split_hold, Basili Tutmayi Böl
 lerp_speed_changes, Speed Change'leri Arastir
 repeat_hold_mids, Basili Tutma Ortalarini Tekrarla
-flick_type, Firlatma TÃ¼rÃ¼
-hold_type, Basili Tutma TÃ¼rÃ¼
+flick_type, Firlatma Türü
+hold_type, Basili Tutma Türü
 metadata, Meta veri
 title, Baslik
 designer, Tasarimci
-artist, SanatÃ§i
+artist, Sanatçi
 jacket, Kapak
 audio, Ses
-music_file, MÃ¼zik Dosyasi
-music_offset, MÃ¼zik Kaydirma
+music_file, Müzik Dosyasi
+music_offset, Müzik Kaydirma
 volume_master, Ana Ses
 volume_bgm, BGM Ses
 volume_se, SE Ses
@@ -169,53 +169,53 @@ notes_per_second,Notes per Second
 average_difficulty,Average Difficulty
 hardest_segment,Hardest Segment
 easiest_segment,Easiest Segment
-goto_measure, Ã–lÃ§Ã¼ye Git
-division, %d BÃ¶lÃ¼m
-division_affix, %d BÃ¶lÃ¼m
-custom, Ã–zellestir
-custom_division, Ã–zellestirilmis BÃ¶lÃ¼m
+goto_measure, Ölçüye Git
+division, %d Bölüm
+division_affix, %d Bölüm
+custom, Özellestir
+custom_division, Özellestirilmis Bölüm
 snap_mode, Snap
-snap_mode_relative, GÃ¶receli Snap
+snap_mode_relative, Göreceli Snap
 snap_mode_absolute, Mutlak Snap
 snap_mode_individual_absolute, Bireysel Mutlak Snap
 zoom, Yakinlastir
-show_step_outlines, Basili Tutma Ortasi Ã‡izgilerini GÃ¶ster
-draw_waveform, Dalga Formunu GÃ¶ster
+show_step_outlines, Basili Tutma Ortasi Çizgilerini Göster
+draw_waveform, Dalga Formunu Göster
 draw_hitboxes,Show Timing And Hitbox For Selected Notes
 draw_note_overlap_glow,Highlight Overlapping Notes
-edit_bpm, BPM'i DÃ¼zenle
+edit_bpm, BPM'i Düzenle
 tick, Tik
 remove, Kaldir
-edit_time_signature, Zaman Imzasini DÃ¼zenle
-measure, Ã–lÃ§Ã¼
+edit_time_signature, Zaman Imzasini Düzenle
+measure, Ölçü
 speed_change, Speed Change
 speed_changes, Speed Changes
-edit_speed_change, Speed Change DÃ¼zenle
+edit_speed_change, Speed Change Düzenle
 speed_change_speed, Hiz
 layer, Katman
-edit_event, Olayi DÃ¼zenle
+edit_event, Olayi Düzenle
 beat, Vurus
 lane, Yol
 width, Genislik
 advanced, Gelismis
-note_properties_note, Nota Ã–zellikleri
-note_properties_speed_change, Speed Changes Ã–zellikleri
-note_properties_hold_note, Basili Tutma Nota Ã–zellikleri
-note_properties_not_selected, Speed Change'ler veya notalar seÃ§ilmedi
-note_properties_many_hold_notes, Birden fazla basili tutma notasi seÃ§ildi
-translated_by, Ã‡eviren: %s
-zoom_tooltip, Ctrl-tiklayarak degeri dÃ¼zenleyin
+note_properties_note, Nota Özellikleri
+note_properties_speed_change, Speed Changes Özellikleri
+note_properties_hold_note, Basili Tutma Nota Özellikleri
+note_properties_not_selected, Speed Change'ler veya notalar seçilmedi
+note_properties_many_hold_notes, Birden fazla basili tutma notasi seçildi
+translated_by, Çeviren: %s
+zoom_tooltip, Ctrl-tiklayarak degeri düzenleyin
 shorten_early_window,Shorten Early Window
 perfect,Perfect
 great,Great
 good,Good
 
 # preset manager
-presets, Ã–n Ayarlar
-no_presets, Ã–n ayar mevcut degil
+presets, Ön Ayarlar
+no_presets, Ön ayar mevcut degil
 name, Isim
-description, AÃ§iklama
-create_preset, Ã–n Ayar Olustur
+description, Açiklama
+create_preset, Ön Ayar Olustur
 search, Ara...
 confirm, Onayla
 
@@ -225,19 +225,19 @@ name, Isim
 note_speed,Note speed
 create_layer, Katman Olustur
 confirm, Onayla
-show_all_layers, TÃ¼m Katmanlari GÃ¶ster
+show_all_layers, Tüm Katmanlari Göster
 layer_properties,Layer Properties
 layer_up, Yukari Tasi
 layer_down, Asagi Tasi
 layer_merge, Katmani Birlestir
 layer_delete, Katmani Sil
 layer_hide, Katmani Gizle
-layer_show, Katmani GÃ¶ster
+layer_show, Katmani Göster
 
 # waypoint manager
 waypoints, Noktalar
 create_waypoint, Nokta Olustur
-edit_waypoint, Noktayi DÃ¼zenle
+edit_waypoint, Noktayi Düzenle
 waypoint_name, Isim
 
 # commands
@@ -249,19 +249,19 @@ new_chart, Yeni Grafik
 toggle_playback, Oynat / Duraklat
 cancel_paste, Yapistirmayi Iptal Et
 stop, Durdur
-previous_tick, Ã–nceki Tik
+previous_tick, Önceki Tik
 next_tick, Sonraki Tik
-timeline_select, Zaman Ã‡izelgesi - SeÃ§
-timeline_tap, Zaman Ã‡izelgesi - Dokunus Ekle
-timeline_hold, Zaman Ã‡izelgesi - Basili Tut Ekle
-timeline_hold_step, Zaman Ã‡izelgesi - Basili Tut Orta Ekle
+timeline_select, Zaman Çizelgesi - Seç
+timeline_tap, Zaman Çizelgesi - Dokunus Ekle
+timeline_hold, Zaman Çizelgesi - Basili Tut Ekle
+timeline_hold_step, Zaman Çizelgesi - Basili Tut Orta Ekle
 timeline_flick_left,Timeline - Insert Flick Left
 timeline_flick_right,Timeline - Insert Flick Right
 timeline_flick_up,Timeline - Insert Flick Up
 timeline_flick_down,Timeline - Insert Flick Down
-timeline_bpm, Zaman Ã‡izelgesi - BPM Ekle
-timeline_time_signature, Zaman Ã‡izelgesi - Zaman Imzasi Ekle
-timeline_speed_change, Zaman Ã‡izelgesi - Speed Degisikligi Ekle
+timeline_bpm, Zaman Çizelgesi - BPM Ekle
+timeline_time_signature, Zaman Çizelgesi - Zaman Imzasi Ekle
+timeline_speed_change, Zaman Çizelgesi - Speed Degisikligi Ekle
 make_flick_left,Timeline - Make note a flick left
 make_flick_right,Timeline - Make note a flick right
 make_flick_up,Timeline - Make note a flick up
@@ -281,7 +281,7 @@ speed_change_si,Increase speed change by 0.1
 speed_change_sd,Decrease speed change by 0.1
 zoom_in, Yakinlastir
 zoom_out, Uzaklastir
-toggle_show_all_layers,TÃ¼m Katmanlari GÃ¶ster
+toggle_show_all_layers,Tüm Katmanlari Göster
 quantize,Kuantala
 estimate_bpm,BPM Tahmin Et
 theoretical_bpm,Teorik BPM

@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
-project(MikuMikuWorld VERSION 5.0.2 LANGUAGES C CXX)
+project(MikuMikuWorld VERSION 5.1.0 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -55,6 +55,18 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(ogg opus opusfile)
 
+# Brotli decoder for ML tempo detection model bundle
+set(BROTLI_DISABLE_TESTS ON CACHE BOOL "" FORCE)
+set(BROTLI_BUNDLED_MODE ON CACHE BOOL "" FORCE)
+set(BROTLI_BUILD_TOOLS OFF CACHE BOOL "" FORCE)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+FetchContent_Declare(
+    brotli
+    GIT_REPOSITORY https://github.com/google/brotli.git
+    GIT_TAG        v1.1.0
+)
+FetchContent_MakeAvailable(brotli)
+
 # Source Files
 set(SOURCES
     Depends/glad/src/glad.c
@@ -106,6 +118,12 @@ set(SOURCES
     MikuMikuWorld/CopyHistory.cpp
     MikuMikuWorld/ScorePreviewWindow.cpp
     MikuMikuWorld/SonolusImporter.cpp
+    MikuMikuWorld/TimingEditorWindow.cpp
+    MikuMikuWorld/TempoDetect/TempoDetectAssets.cpp
+    MikuMikuWorld/TempoDetect/TempoDetectMel.cpp
+    MikuMikuWorld/TempoDetect/TempoDetectEngine.cpp
+    MikuMikuWorld/TempoDetect/TempoDetectReader.cpp
+    MikuMikuWorld/TempoDetect/TempoDetectAssist.cpp
     MikuMikuWorld/UI.cpp
     MikuMikuWorld/Utilities.cpp
 )
@@ -138,7 +156,7 @@ target_compile_definitions(MikuMikuWorld PRIVATE
     _CRT_SECURE_NO_WARNINGS
     _ENABLE_EXTENDED_ALIGNED_STORAGE
     NOMINMAX
-    MMW_VERSION="5.0.2.0"
+    MMW_VERSION="5.1.0.0"
 )
 
 # OpenGL Find & Link
@@ -170,6 +188,7 @@ target_link_libraries(MikuMikuWorld PRIVATE
     ogg
     opus
     opusfile
+    brotlidec
 )
 
 # Platform Specific Link Libraries

@@ -1,9 +1,10 @@
 # Dependencies Report
 
 ## Summary
-- **Current Version**: `5.0.2.0` (C++20)
+- **Current Version**: `5.1.0.0` (C++20)
+- **License**: GNU AGPL-3.0-or-later (preserving original MIT license notices in `Licenses/`)
 - **Bundled / Vendored Libraries (`Depends/`)**: 10 (Dear ImGui, GLFW, GLAD, DirectXMath, miniaudio, stb_image, stb_vorbis, nlohmann/json, cpp-httplib, zlib)
-- **CMake `FetchContent` Dependencies**: 5 (GLFW, portable-file-dialogs, libogg, libopus, opusfile)
+- **CMake `FetchContent` Dependencies**: 6 (GLFW, portable-file-dialogs, libogg, libopus, opusfile, Brotli)
 - **Optional External Runtime Tool**: 1 (FFmpeg CLI for Game Preview MP4 video export)
 - **Platform SDKs**: Windows 10/11 SDK (Win32 / COM `IFileDialog` / GDI / OpenGL / Version), macOS Frameworks (Cocoa / OpenGL), Linux (X11 / OpenGL / ALSA / D-Bus)
 - **Runtime Font Assets**: 2 (FontAwesome 5 Solid, Noto Sans CJK)
@@ -25,6 +26,8 @@
 | **libogg** | v1.3.5 | Ogg bitstream framing required by `opusfile` | Linked by `opusfile` | Cross-platform | Fetched & built statically via CMake `FetchContent` (`build/_deps/ogg-*`). |
 | **libopus** | v1.5.2 | Opus audio codec decoder | Linked by `opusfile` | Cross-platform | Fetched & built statically via CMake `FetchContent` (`build/_deps/opus-*`). |
 | **opusfile** | `master` | High-level `.opus` audio stream decoding (48 kHz PCM) | `Audio/Sound.cpp` | Cross-platform | Fetched & built statically via CMake `FetchContent` (`build/_deps/opusfile-*`). |
+| **Brotli** *(MIT License)* | v1.1.0 | Decompresses the downloaded ML tempo detection model bundle (`staged-17-f16.rten.onnx.bundle.br`) — `https://github.com/google/brotli` | `TempoDetect/TempoDetectAssets.cpp` | Cross-platform | Fetched & built statically via CMake `FetchContent` (`brotlidec`). License notice in `Licenses/Brotli-MIT.txt`. |
+| **Next SEKAI Editor Tempo Detection** *(GNU AGPL-3.0-or-later)* | `main` | ML tempo/beat/downbeat detection frontend, OpenGL 3.3 Core inference shaders, reader v2 decoder, and timing model-assist logic (`Copyright (C) 2026 Kyle Chang`, `https://github.com/qwewqa/next-sekai-editor-experiments`) | `TempoDetect/*.h`, `TempoDetect/*.cpp` | Cross-platform | Ported directly into `MikuMikuWorld/TempoDetect/`; model weights auto-downloaded/cached at runtime. Notice in `Licenses/NextSekaiTempoDetect-AGPL-3.0-or-later.txt`. |
 | **JSON for Modern C++ (`nlohmann/json`)** | 3.12.0 | Chart serialization/deserialization, configuration (`config.json`), and presets | `Score.cpp`, `ApplicationConfiguration.cpp`, `JsonIO.cpp`, `NotesPreset.cpp` | Cross-platform | Vendored header-only library under `Depends/json`. |
 | **cpp-httplib** | 0.30.1 | Gzip compression/decompression helpers for `.gz` chart files | `Score.cpp` | Cross-platform | Git submodule under `Depends/cpp-httplib`. |
 | **zlib** | 1.3.2 | Deflate/gzip compression backend for chart `.gz` files | Linked by `cpp-httplib` / `Score.cpp` | Cross-platform | System `ZLIB` on macOS/Linux; precompiled `Depends/zlib/lib/zlibstatic.lib` fallback on Windows. |
@@ -40,7 +43,7 @@
 
 1. **CMake (`CMakeLists.txt`) — Cross-Platform Primary Build**
    - Requires **CMake 3.20+** and **C++20**.
-   - Automatically fetches `glfw` (`3.4`), `portable-file-dialogs` (`main`), `ogg` (`v1.3.5`), `opus` (`v1.5.2`), and `opusfile` (`master`) via `FetchContent`.
+   - Automatically fetches `glfw` (`3.4`), `portable-file-dialogs` (`main`), `ogg` (`v1.3.5`), `opus` (`v1.5.2`), `opusfile` (`master`), and `brotli` (`v1.1.0`) via `FetchContent`.
    - Builds a native `.app` bundle on macOS (`Contents/Resources/res/`), a GUI executable without a console window on Windows (`/SUBSYSTEM:WINDOWS /ENTRY:mainCRTStartup`), and a standard binary on Linux.
    - Automatically copies `MikuMikuWorld/res/` and `readme.html` next to the built executable (or into the macOS bundle).
 

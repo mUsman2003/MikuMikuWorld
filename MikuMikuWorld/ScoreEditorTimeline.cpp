@@ -687,6 +687,9 @@ namespace MikuMikuWorld
 
 	void ScoreEditorTimeline::handleKeyboardShortcuts()
 	{
+		if (ImGui::IsPopupOpen(nullptr, ImGuiPopupFlags_AnyPopupId))
+			return;
+
 		const bool mouseReleased = ImGui::IsMouseReleased(ImGuiMouseButton_Left);
 
 		// Helper to check if a binding is triggered

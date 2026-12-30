@@ -439,10 +439,10 @@ namespace MikuMikuWorld
 		{
 			UI::beginPropertyColumns("general");
 
-			double beat = selectedTick / static_cast<float>(TICKS_PER_BEAT);
+			double beat = selectedTick / static_cast<double>(TICKS_PER_BEAT);
 			if (UI::addDoubleProperty(getString("beat"), beat, "%.3f"))
 			{
-				const auto newTick = std::floor(beat * TICKS_PER_BEAT);
+				const int newTick = static_cast<int>(std::llround(beat * static_cast<double>(TICKS_PER_BEAT)));
 				for (auto &id : context.selectedNotes)
 				{
 					const auto it = context.score.notes.find(id);

@@ -116,7 +116,7 @@
     <ClCompile>
       <WarningLevel>Level1</WarningLevel>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;NOMINMAX;MMW_VERSION="5.0.2.0";_DEBUG;DEBUG</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;NOMINMAX;MMW_VERSION="5.1.0.0";_DEBUG;DEBUG</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <AdditionalIncludeDirectories>../Depends/DirectXMath;../Depends/glad/include;../Depends/GLFW/include;../Depends/stb_image;../Depends/miniaudio;../Depends/json;../Depends/stb_vorbis;../Depends;../Depends/openssl/include;../Depends/zlib/include;../build/_deps/portable-file-dialogs-src;../build/_deps/opusfile-src/include;../build/_deps/opus-src/include;../build/_deps/ogg-src/include</AdditionalIncludeDirectories>
@@ -140,7 +140,7 @@ copy /Y "$(SolutionDir)readme.html" "$(OutDir)readme.html"</Command>
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;NOMINMAX;MMW_VERSION="5.0.2.0"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;NOMINMAX;MMW_VERSION="5.1.0.0"</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <AdditionalIncludeDirectories>../Depends/DirectXMath;../Depends/glad/include;../Depends/GLFW/include;../Depends/stb_image;../Depends/miniaudio;../Depends/json;../Depends/stb_vorbis;../Depends;../Depends/openssl/include;../Depends/zlib/include;../build/_deps/portable-file-dialogs-src;../build/_deps/opusfile-src/include;../build/_deps/opus-src/include;../build/_deps/ogg-src/include</AdditionalIncludeDirectories>
@@ -219,6 +219,12 @@ xcopy "$(OutDir)res\" "$(SolutionDir)..\MMW4A_v4.3.1_Output\res\" /E /Y /Q</Comm
     <ClCompile Include="CopyHistory.cpp" />
     <ClCompile Include="ScorePreviewWindow.cpp" />
     <ClCompile Include="SonolusImporter.cpp" />
+    <ClCompile Include="TimingEditorWindow.cpp" />
+    <ClCompile Include="TempoDetect\TempoDetectAssets.cpp" />
+    <ClCompile Include="TempoDetect\TempoDetectMel.cpp" />
+    <ClCompile Include="TempoDetect\TempoDetectEngine.cpp" />
+    <ClCompile Include="TempoDetect\TempoDetectReader.cpp" />
+    <ClCompile Include="TempoDetect\TempoDetectAssist.cpp" />
     <ClCompile Include="UI.cpp" />
     <ClCompile Include="Utilities.cpp" />
   </ItemGroup>
@@ -244,6 +250,13 @@ xcopy "$(OutDir)res\" "$(SolutionDir)..\MMW4A_v4.3.1_Output\res\" /E /Y /Q</Comm
     <ClInclude Include="CopyHistory.h" />
     <ClInclude Include="ScorePreviewWindow.h" />
     <ClInclude Include="SonolusImporter.h" />
+    <ClInclude Include="TimingEditorWindow.h" />
+    <ClInclude Include="TempoDetect\TempoDetectTypes.h" />
+    <ClInclude Include="TempoDetect\TempoDetectAssets.h" />
+    <ClInclude Include="TempoDetect\TempoDetectMel.h" />
+    <ClInclude Include="TempoDetect\TempoDetectEngine.h" />
+    <ClInclude Include="TempoDetect\TempoDetectReader.h" />
+    <ClInclude Include="TempoDetect\TempoDetectAssist.h" />
     <ClInclude Include="File.h" />
     <ClInclude Include="HistoryManager.h" />
     <ClInclude Include="IconsFontAwesome5.h" />

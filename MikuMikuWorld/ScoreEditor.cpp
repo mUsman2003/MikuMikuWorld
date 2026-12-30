@@ -68,6 +68,7 @@ namespace MikuMikuWorld
 
 	void ScoreEditor::uninitialize()
 	{
+		timingEditorWindow.closeAndRestore(context);
 		sonolusImporter.shutdown();
 		context.audio.uninitializeAudioEngine();
 		timeline.background.dispose();
@@ -91,7 +92,7 @@ namespace MikuMikuWorld
 
 		drawToolbar();
 
-		if (!ImGui::GetIO().WantTextInput)
+		if (!ImGui::GetIO().WantTextInput && !timingEditorWindow.isModalOpen())
 		{
 			if (ImGui::IsAnyPressed(config.input.create))
 			{
@@ -487,6 +488,7 @@ namespace MikuMikuWorld
 		ImGui::End();
 
 		copyHistoryWindow.update(context, presetManager, copyHistoryManager, &timeline);
+		timingEditorWindow.update(context, timeline);
 
 		if (ImGui::Begin(IMGUI_TITLE(ICON_FA_PLAY, "game_preview"),
 						 NULL,
@@ -884,6 +886,12 @@ namespace MikuMikuWorld
 			ImGui::Separator();
 			if (ImGui::MenuItem(getString("select_all"), ToShortcutString(config.input.selectAll)))
 				context.selectAll();
+
+			ImGui::Separator();
+			if (ImGui::MenuItem("Timing Editor..."))
+			{
+				timingEditorWindow.openForContext(context, timeline);
+			}
 
 			ImGui::Separator();
 			if (ImGui::MenuItem(getString("settings"), ToShortcutString(config.input.openSettings)))

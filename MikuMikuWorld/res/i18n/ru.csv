@@ -1,57 +1,57 @@
 # code: ru
 # key, value
 
-language_name, Ð ÑƒÑÑÐºÐ¸Ð¹
+language_name, Русский
 translator, Nobody (@_notfallen_)
 
-# menu bar / Ð±Ð°Ñ€ Ð¼ÐµÐ½ÑŽ
-file, Ð¤Ð°Ð¹Ð»
-new, ÐÐ¾Ð²Ñ‹Ð¹
-open, ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ
-open_recent, ÐžÑ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ð½ÐµÐ´Ð°Ð²Ð½Ð¸Ð¹
-clear, ÐžÑ‡Ð¸ÑÑ‚Ð¸Ñ‚ÑŒ
-save, Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ
-save_as, Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ ÐºÐ°Ðº
-exit, Ð’Ñ‹Ð¹Ñ‚Ð¸
-edit, Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ
-undo, ÐžÑ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ
-redo, ÐŸÐµÑ€ÐµÐ´ÐµÐ»Ð°Ñ‚ÑŒ
-select_all, Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ Ð²ÑÑ‘
-view, Ð’Ð¸Ð´
-settings, ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸
-window, ÐžÐºÐ½Ð¾
+# menu bar / бар меню
+file, Файл
+new, Новый
+open, Открыть
+open_recent, Открыть недавний
+clear, Очистить
+save, Сохранить
+save_as, Сохранить как
+exit, Выйти
+edit, Изменить
+undo, Отменить
+redo, Переделать
+select_all, Выбрать всё
+view, Вид
+settings, Настройки
+window, Окно
 vsync, VSync
-show_fps, ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ FPS
-debug, ÐžÑ‚Ð»Ð°Ð´ÐºÐ°
-create_auto_save, Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ Ð°Ð²Ñ‚Ð¾-ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¸Ðµ
-help, ÐŸÐ¾Ð¼Ð¾Ñ‰ÑŒ
-about, Ðž Ð¿Ñ€Ð¸Ð»Ð¾Ð¶ÐµÐ½Ð¸Ð¸
+show_fps, Показывать FPS
+debug, Отладка
+create_auto_save, Создать авто-сохранение
+help, Помощь
+about, О приложении
 
 # dialogs
-file_not_found, Ð¤Ð°Ð¹Ð» Ð½Ðµ Ð½Ð°Ð¹Ð´ÐµÐ½
-file_not_found_msg1, Ð¤Ð°Ð¹Ð»
-file_not_found_msg2, ÐžÐ½ Ð½Ðµ Ð±Ñ‹Ð» Ð½Ð°Ð¹Ð´ÐµÐ½
-remove_recent_file_not_found, Ð’Ñ‹ Ñ…Ð¾Ñ‚Ð¸Ñ‚Ðµ ÑƒÐ´Ð°Ð»Ð¸Ñ‚ÑŒ ÐµÐ³Ð¾ Ð¸Ð· Ð½ÐµÐ´Ð°Ð²Ð½Ð¸Ñ… Ñ„Ð°Ð¹Ð»Ð¾Ð²?
-yes, Ð”Ð°
-no, ÐÐµÑ‚
-unsaved_changes, ÐÐµÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ
-ask_save, Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð½ÐµÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ?
-warn_unsaved, Ð›ÑŽÐ±Ñ‹Ðµ Ð½ÐµÑÐ¾Ñ…Ñ€Ð°Ð½Ñ‘Ð½Ð½Ñ‹Ðµ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ Ð¸ÑÑ‡ÐµÐ·Ð½ÑƒÑ‚.
-save_changes, Ð¡Ð¾Ñ…Ñ€Ð°Ð½Ð¸Ñ‚ÑŒ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ
-discard_changes, Ð¡Ð±Ñ€Ð¾ÑÐ¸Ñ‚ÑŒ Ð¸Ð·Ð¼ÐµÐ½ÐµÐ½Ð¸Ñ
-score_file, Ð¤Ð°Ð¹Ð» Ð½Ð¾Ñ‚
-error, ÐžÑˆÐ¸Ð±ÐºÐ°
-error_load_score_file, ÐŸÑ€Ð¾Ð¸Ð·Ð¾ÑˆÐ»Ð° Ð¾ÑˆÐ¸Ð±ÐºÐ° Ð¿Ñ€Ð¸ Ð¿Ð¾Ð¿Ñ‹Ñ‚ÐºÐµ Ð¿Ñ€Ð¾Ñ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ð½Ð¾Ñ‚Ñ‹.
-error_load_music_file, ÐÐµ ÑƒÐ´Ð°Ð»Ð¾ÑÑŒ Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚ÑŒ Ñ„Ð°Ð¹Ð» Ð¼ÑƒÐ·Ñ‹ÐºÐ¸.
-cancel, ÐžÑ‚Ð¼ÐµÐ½Ð°
-general, ÐžÐ±Ñ‰Ð¸Ð¹
-key_config, ÐšÐ¾Ð½Ñ„Ð¸Ð³ÑƒÑ€Ð°Ñ†Ð¸Ñ ÐºÐ»Ð°Ð²Ð¸Ñˆ
-language, Ð¯Ð·Ñ‹Ðº
-auto, ÐÐ²Ñ‚Ð¾
-auto_save, ÐÐ²Ñ‚Ð¾-ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¸Ðµ
-auto_save_enable, ÐÐ²Ñ‚Ð¾-ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¸Ðµ Ð²ÐºÐ»ÑŽÑ‡ÐµÐ½Ð¾
-auto_save_interval, Ð˜Ð½Ñ‚ÐµÑ€Ð²Ð°Ð» Ð°Ð²Ñ‚Ð¾-ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¸Ñ (Ð¼Ð¸Ð½)
-auto_save_count, ÐœÐ°ÐºÑÐ¸Ð¼Ð°Ð»ÑŒÐ½Ð¾Ðµ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ Ð°Ð²Ñ‚Ð¾-ÑÐ¾Ñ…Ñ€Ð°Ð½ÐµÐ½Ð¸Ð¹
+file_not_found, Файл не найден
+file_not_found_msg1, Файл
+file_not_found_msg2, Он не был найден
+remove_recent_file_not_found, Вы хотите удалить его из недавних файлов?
+yes, Да
+no, Нет
+unsaved_changes, Несохранённые изменения
+ask_save, Сохранить несохранённые изменения?
+warn_unsaved, Любые несохранённые изменения исчезнут.
+save_changes, Сохранить изменения
+discard_changes, Сбросить изменения
+score_file, Файл нот
+error, Ошибка
+error_load_score_file, Произошла ошибка при попытке прочитать ноты.
+error_load_music_file, Не удалось открыть файл музыки.
+cancel, Отмена
+general, Общий
+key_config, Конфигурация клавиш
+language, Язык
+auto, Авто
+auto_save, Авто-сохранение
+auto_save_enable, Авто-сохранение включено
+auto_save_interval, Интервал авто-сохранения (мин)
+auto_save_count, Максимальное количество авто-сохранений
 accent_color,Accent Color
 accent_color_help,Select an accent color to apply. The first slot can be customized from the color controls below.
 select_accent_color,Select an accent color.
@@ -61,74 +61,74 @@ select_mainlane_color,Select a main lane color.
 select_measure_and_beat_color,Select a measure/beat color.
 select_divider_color,Select a divider color.
 select_waveform_color,Select a waveform color.
-display_mode, Ð ÐµÐ¶Ð¸Ð¼ Ð¸Ð½Ñ‚ÐµÑ€Ñ„ÐµÐ¹ÑÐ°
-theme, Ð¢ÐµÐ¼Ð°
-base_theme, Ð‘Ð°Ð·Ð¾Ð²Ð°Ñ Ñ‚ÐµÐ¼Ð°
-theme_light, Ð¡Ð²ÐµÑ‚Ð»Ð°Ñ
-theme_dark, Ð¢Ñ‘Ð¼Ð½Ð°Ñ
-custom_color, ÐšÐ°ÑÑ‚Ð¾Ð¼Ð½Ñ‹Ð¹ Ñ†Ð²ÐµÑ‚
-timeline, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½
-match_notes_size_to_timeline, Ð¡Ð¾Ð¿Ð¾ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ Ñ€Ð°Ð·Ð¼ÐµÑ€ Ð½Ð¾Ñ‚ Ñ ÑˆÐ¸Ñ€Ð¸Ð½Ð¾Ð¹ Ñ‚Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½Ð°
-lane_width, Ð¨Ð¸Ñ€Ð¸Ð½Ð° Ð¿Ð¾Ð»Ð¾ÑÑ‹
-notes_height, Ð’Ñ‹ÑÐ¾Ñ‚Ð° Ð½Ð¾Ñ‚
-scrolling, ÐŸÑ€Ð¾ÐºÑ€ÑƒÑ‡Ð¸Ð²Ð°Ð½Ð¸Ðµ
-scroll_speed_normal, Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÐ¸
-scroll_speed_shift, Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÐ¸ (Ð¨Ð¸Ñ„Ñ‚)
-use_smooth_scroll, Ð˜ÑÐ¿Ð¾Ð»ÑŒÐ·Ð¾Ð²Ð°Ñ‚ÑŒ Ð¿Ð»Ð°Ð²Ð½ÑƒÑŽ Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÑƒ
-smooth_scroll_time, Ð’Ñ€ÐµÐ¼Ñ Ð¿Ð»Ð°Ð²Ð½Ð¾Ð¹ Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÐ¸
-return_to_last_tick, Ð’ÐµÑ€Ð½ÑƒÑ‚ÑŒÑÑ Ðº Ð¿Ð¾ÑÐ»ÐµÐ´Ð½ÐµÐ¼Ñƒ Ñ‚Ð¸ÐºÑƒ Ð½Ð° Ð¿Ð°ÑƒÐ·Ðµ
-cursor_auto_scroll, ÐÐ²Ñ‚Ð¾-Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÐ° ÐºÑƒÑ€ÑÐ¾Ñ€Ð°
-cursor_auto_scroll_amount, ÐŸÑ€Ð¾Ñ†ÐµÐ½Ñ‚ Ð°Ð²Ñ‚Ð¾-Ð¿Ñ€Ð¾ÐºÑ€ÑƒÑ‚ÐºÐ¸ ÐºÑƒÑ€ÑÐ¾Ñ€Ð° Ñ Ñ‚Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½Ð°
-background, Ð—Ð°Ð´Ð½Ð¸Ð¹ Ñ„Ð¾Ð½
-background_image, Ð¤Ð¾Ñ‚Ð¾Ð³Ñ€Ð°Ñ„Ð¸Ñ Ð·Ð°Ð´Ð½ÐµÐ³Ð¾ Ñ„Ð¾Ð½Ð°
-draw_background, ÐÐ°Ñ€Ð¸ÑÐ¾Ð²Ð°Ñ‚ÑŒ Ñ„Ð¾Ñ‚Ð¾Ð³Ñ€Ð°Ñ„Ð¸ÑŽ Ð·Ð°Ð´Ð½ÐµÐ³Ð¾ Ñ„Ð¾Ð½Ð°
-background_brightnes, Ð¯Ñ€ÐºÐ¾ÑÑ‚ÑŒ Ð·Ð°Ð´Ð½ÐµÐ³Ð¾ Ñ„Ð¾Ð½Ð°
-lanes_opacity, ÐÐµÐ¿Ñ€Ð¾Ð·Ñ€Ð°Ñ‡Ð½Ð¾ÑÑ‚ÑŒ Ð¿Ð¾Ð»Ð¾ÑÑ‹
+display_mode, Режим интерфейса
+theme, Тема
+base_theme, Базовая тема
+theme_light, Светлая
+theme_dark, Тёмная
+custom_color, Кастомный цвет
+timeline, Таймлайн
+match_notes_size_to_timeline, Сопоставить размер нот с шириной таймлайна
+lane_width, Ширина полосы
+notes_height, Высота нот
+scrolling, Прокручивание
+scroll_speed_normal, Скорость прокрутки
+scroll_speed_shift, Скорость прокрутки (Шифт)
+use_smooth_scroll, Использовать плавную прокрутку
+smooth_scroll_time, Время плавной прокрутки
+return_to_last_tick, Вернуться к последнему тику на паузе
+cursor_auto_scroll, Авто-прокрутка курсора
+cursor_auto_scroll_amount, Процент авто-прокрутки курсора с таймлайна
+background, Задний фон
+background_image, Фотография заднего фона
+draw_background, Нарисовать фотографию заднего фона
+background_brightnes, Яркость заднего фона
+lanes_opacity, Непрозрачность полосы
 waveform_opacity,Waveform Opacity
-video, Ð’Ð¸Ð´ÐµÐ¾
-notes_se, Ð—Ð²ÑƒÐºÐ¾Ð²Ð¾Ð¹ ÑÑ„Ñ„ÐµÐºÑ‚ Ð½Ð¾Ñ‚
-show_tick_in_properties, ÐŸÐ¾ÐºÐ°Ð·Ñ‹Ð²Ð°Ñ‚ÑŒ Ñ‚Ð¸Ðº Ð² Ñ…Ð°Ñ€Ð°ÐºÑ‚ÐµÑ€Ð¸ÑÑ‚Ð¸ÐºÐ°Ñ…
+video, Видео
+notes_se, Звуковой эффект нот
+show_tick_in_properties, Показывать тик в характеристиках
 hold_extension,Hold Extension
 hold_extension_max_measure_count,Max Distance for Extension
 hold_extension_beat_weight,Beat Distance Weight
 hold_extension_lane_weight,Lane Distance Weight
 hold_mid_npm_weight,Mid Ticks Difficulty Weight
-translation_by, ÐŸÐµÑ€ÐµÐ²Ð¾Ð´ Ð¾Ñ‚ %s
+translation_by, Перевод от %s
 
-# score editor / Ð ÐµÐ´Ð°ÐºÑ‚Ð¾Ñ€ ÑƒÑ€Ð¾Ð²Ð½Ñ
-options, ÐÐ°ÑÑ‚Ñ€Ð¾Ð¹ÐºÐ¸
-chart_properties, Ð¥Ð°Ñ€Ð°ÐºÑ‚ÐµÑ€Ð¸ÑÑ‚Ð¸ÐºÐ¸ Ñ‡Ð°Ñ€Ñ‚Ð°
-note_properties, Ð¥Ð°Ñ€Ð°ÐºÑ‚ÐµÑ€Ð¸ÑÑ‚Ð¸ÐºÐ¸ Ð½Ð¾Ñ‚
-notes_timeline, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½ Ð½Ð¾Ñ‚
-select, Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ
-tap, ÐÐ¾Ñ‚Ð°
-hold_start, Ð¥Ð¾Ð»Ð´
-hold_step, Ð¢Ð¸Ðº Ñ…Ð¾Ð»Ð´Ð°
-flick, Ð¤Ð»Ð¸Ðº
+# score editor / Редактор уровня
+options, Настройки
+chart_properties, Характеристики чарта
+note_properties, Характеристики нот
+notes_timeline, Таймлайн нот
+select, Выбрать
+tap, Нота
+hold_start, Холд
+hold_step, Тик холда
+flick, Флик
 flick_up,Flick Up
 flick_down,Flick Down
 flick_left,Flick Left
 flick_right,Flick Right
 bpm, BPM
-time_signature, ÐžÑ‚Ð¼ÐµÑ‚ÐºÐ° Ð²Ñ€ÐµÐ¼ÐµÐ½Ð¸
-none, ÐÐ¸Ñ‡ÐµÐ³Ð¾
-default, ÐŸÐ¾ ÑƒÐ¼Ð¾Ð»Ñ‡Ð°Ð½Ð¸ÑŽ
-left, Ð’Ð»ÐµÐ²Ð¾
-right, Ð’Ð¿Ñ€Ð°Ð²Ð¾
-up, Ð’Ð²ÐµÑ€Ñ…
+time_signature, Отметка времени
+none, Ничего
+default, По умолчанию
+left, Влево
+right, Вправо
+up, Вверх
 down,Down
-normal, ÐžÐ±Ñ‹Ñ‡Ð½Ñ‹Ð¹
-hidden, Ð¡ÐºÑ€Ñ‹Ñ‚Ñ‹Ð¹
-skip, ÐŸÑ€Ð¾Ð¿ÑƒÑÑ‚Ð¸Ñ‚ÑŒ
-linear, Ð›Ð¸Ð½ÐµÐ¹Ð½Ð¾
-delete, Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ
-copy, Ð¡ÐºÐ¾Ð¿Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ
-cut, Ð’Ñ‹Ñ€ÐµÐ·Ð°Ñ‚ÑŒ
-paste, Ð’ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ
-flip_paste, Ð’ÑÑ‚Ð°Ð²Ð¸Ñ‚ÑŒ Ð¸ Ð¿Ð¾Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ
-duplicate, Ð”ÑƒÐ±Ð»Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ
-flip_duplicate, Ð”ÑƒÐ±Ð»Ð¸Ñ€Ð¾Ð²Ð°Ñ‚ÑŒ Ð¸ Ð¿Ð¾Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ
-flip, ÐŸÐ¾Ð²ÐµÑ€Ð½ÑƒÑ‚ÑŒ
+normal, Обычный
+hidden, Скрытый
+skip, Пропустить
+linear, Линейно
+delete, Удалить
+copy, Скопировать
+cut, Вырезать
+paste, Вставить
+flip_paste, Вставить и повернуть
+duplicate, Дублировать
+flip_duplicate, Дублировать и повернуть
+flip, Повернуть
 mirror,Mirror
 clamp,Clamp
 spread,Spread
@@ -137,131 +137,131 @@ group,Group
 ungroup,Ungroup
 double_bpm,Double BPM/Stretch Timeline
 halve_bpm,Halve BPM/Compress Timeline
-shrink_down, Ð£Ð¼ÐµÐ½ÑŒÑˆÐ¸Ñ‚ÑŒ
-shrink_up, Ð£Ð²ÐµÐ»Ð¸Ñ‡Ð¸Ñ‚ÑŒ
-connect_holds, Ð¡Ð¾ÐµÐ´Ð¸Ð½Ð¸Ñ‚ÑŒ Ñ…Ð¾Ð»Ð´Ñ‹
-split_hold, Ð Ð°Ð·Ð´ÐµÐ»Ð¸Ñ‚ÑŒ Ñ…Ð¾Ð»Ð´Ñ‹
-lerp_speed_changes, Ð˜Ð½Ñ‚ÐµÑ€Ð¿Ð¾Ð»ÑÑ†Ð¸Ñ Speed Changes
-repeat_hold_mids, ÐŸÐ¾Ð²Ñ‚Ð¾Ñ€Ð¸Ñ‚ÑŒ Ð¢Ð¸Ðº Ð¥Ð¾Ð»Ð´Ð¾Ð²
-flick_type, Ð¢Ð¸Ð¿ Ñ„Ð»Ð¸ÐºÐ°
-hold_type, Ð¢Ð¸Ð¿ Ñ…Ð¾Ð»Ð´Ð°
-metadata, ÐœÐµÑ‚Ð°Ð´Ð°Ñ‚Ð°
-title, ÐÐ°Ð·Ð²Ð°Ð½Ð¸Ðµ
-designer, Ð”Ð¸Ð·Ð°Ð¹Ð½ÐµÑ€
-artist, ÐŸÐµÐ²ÐµÑ†
-jacket, ÐžÐ±Ð»Ð¾Ð¶ÐºÐ°
-audio, ÐÑƒÐ´Ð¸Ð¾
-music_file, Ð¤Ð°Ð¹Ð» Ð¼ÑƒÐ·Ñ‹ÐºÐ¸
-music_offset, Ð¡Ð¼ÐµÑ‰ÐµÐ½Ð¸Ðµ Ð¼ÑƒÐ·Ñ‹ÐºÐ¸
-volume_master, ÐžÐ±Ñ‰Ð°Ñ Ð³Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ
-volume_bgm, Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ Ð¿ÐµÑÐ½Ð¸
-volume_se, Ð“Ñ€Ð¾Ð¼ÐºÐ¾ÑÑ‚ÑŒ Ð·Ð²ÑƒÐºÐ¾Ð²Ñ‹Ñ… ÑÑ„Ñ„ÐµÐºÑ‚Ð¾Ð²
+shrink_down, Уменьшить
+shrink_up, Увеличить
+connect_holds, Соединить холды
+split_hold, Разделить холды
+lerp_speed_changes, Интерполяция Speed Changes
+repeat_hold_mids, Повторить Тик Холдов
+flick_type, Тип флика
+hold_type, Тип холда
+metadata, Метадата
+title, Название
+designer, Дизайнер
+artist, Певец
+jacket, Обложка
+audio, Аудио
+music_file, Файл музыки
+music_offset, Смещение музыки
+volume_master, Общая громкость
+volume_bgm, Громкость песни
+volume_se, Громкость звуковых эффектов
 life,Hitpoints
-statistics, Ð¡Ñ‚Ð°Ñ‚Ð¸ÑÑ‚Ð¸ÐºÐ°
-taps, ÐÐ¾Ñ‚Ñ‹
-flicks, Ð¤Ð»Ð¸ÐºÐ¸
-holds, Ð¥Ð¾Ð»Ð´Ñ‹
-steps, Ð¢Ð¸Ðº Ñ…Ð¾Ð»Ð´Ð¾Ð²
-total, ÐžÐ±Ñ‰Ð¸Ð¹
-combo, ÐšÐ¾Ð¼Ð±Ð¾
+statistics, Статистика
+taps, Ноты
+flicks, Флики
+holds, Холды
+steps, Тик холдов
+total, Общий
+combo, Комбо
 notes_per_minute,Notes per Minute
 notes_per_second,Notes per Second
 average_difficulty,Average Difficulty
 hardest_segment,Hardest Segment
 easiest_segment,Easiest Segment
-goto_measure, ÐŸÐµÑ€ÐµÐ¹Ñ‚Ð¸ Ðº Ð¸Ð·Ð¼ÐµÑ€ÐµÐ½Ð¸ÑŽ
-division, Ð”ÐµÐ»ÐµÐ½Ð¸Ðµ %d
-division_affix, %d Ð”ÐµÐ»ÐµÐ½Ð¸Ð¹
-custom, ÐšÐ°ÑÑ‚Ð¾Ð¼
-custom_division, ÐšÐ°ÑÑ‚Ð¾Ð¼Ð½Ð¾Ðµ Ð´ÐµÐ»ÐµÐ½Ð¸Ðµ
+goto_measure, Перейти к измерению
+division, Деление %d
+division_affix, %d Делений
+custom, Кастом
+custom_division, Кастомное деление
 snap_mode, Snapping
-snap_mode_relative, ÐŸÐ¾Ñ…Ð¾Ð¶Ð¸Ð¹ Snap
-snap_mode_absolute, ÐÐ±ÑÐ¾Ð»ÑŽÑ‚Ð½Ñ‹Ð¹ Snap
-snap_mode_individual_absolute, Ð˜Ð½Ð´Ð¸Ð²Ð¸Ð´ÑƒÐ°Ð»ÑŒÐ½Ñ‹Ð¹ ÐÐ±ÑÐ¾Ð»ÑŽÑ‚Ð½Ñ‹Ð¹ Snap
-zoom, ÐŸÑ€Ð¸Ð±Ð»Ð¸Ð·Ð¸Ñ‚ÑŒ
-show_step_outlines, ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÐºÐ¾Ð½Ñ‚ÑƒÑ€Ñ‹ ÑˆÐ°Ð³Ð¾Ð²
-draw_waveform, ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ñ„Ð¾Ñ€Ð¼Ñƒ Ð²Ð¾Ð»Ð½Ñ‹
+snap_mode_relative, Похожий Snap
+snap_mode_absolute, Абсолютный Snap
+snap_mode_individual_absolute, Индивидуальный Абсолютный Snap
+zoom, Приблизить
+show_step_outlines, Показать контуры шагов
+draw_waveform, Показать форму волны
 draw_hitboxes,Show Timing And Hitbox For Selected Notes
 draw_note_overlap_glow,Highlight Overlapping Notes
-edit_bpm, Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ BPM
-tick, Ð¢Ð¸Ðº
-remove, Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ
-edit_time_signature, Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¾Ñ‚Ð¼ÐµÑ‚ÐºÑƒ Ð²Ñ€ÐµÐ¼ÐµÐ½Ð¸
-measure, Ð¢Ð°ÐºÑ‚
+edit_bpm, Изменить BPM
+tick, Тик
+remove, Удалить
+edit_time_signature, Изменить отметку времени
+measure, Такт
 speed_change, Speed Change
 speed_changes, Speed Changes
-edit_speed_change, Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Speed Change
-speed_change_speed, Ð¡ÐºÐ¾Ñ€Ð¾ÑÑ‚ÑŒ
-layer, Ð¡Ð»Ð¾Ð¹
-edit_event,ã€€Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ ÑÐ¾Ð±Ñ‹Ñ‚Ð¸Ðµ
-beat, Ð‘Ð¸Ñ‚
-lane, ÐŸÐ¾Ð»Ð¾ÑÐ°
-width, Ð¨Ð¸Ñ€Ð¸Ð½Ð°
-advanced, ÐŸÑ€Ð¾Ð´Ð²Ð¸Ð½ÑƒÑ‚Ð¾Ðµ
-note_properties_note, Ð¥Ð°Ñ€Ð°ÐºÑ‚ÐµÑ€Ð¸ÑÑ‚Ð¸ÐºÐ¸ Ð½Ð¾Ñ‚Ñ‹
-note_properties_speed_change, Ð¥Ð°Ñ€Ð°ÐºÑ‚ÐµÑ€Ð¸ÑÑ‚Ð¸ÐºÐ¸ Speed Changes
-note_properties_hold_note, Ð¥Ð°Ñ€Ð°ÐºÑ‚ÐµÑ€Ð¸ÑÑ‚Ð¸ÐºÐ¸ Ñ…Ð¾Ð»Ð´ Ð½Ð¾Ñ‚Ñ‹
-note_properties_not_selected, ÐÐ¸ÐºÐ°ÐºÐ¸Ñ… Ð½Ð¾Ñ‚ Ð¸Ð»Ð¸ Speed Change Ð½Ðµ Ð±Ñ‹Ð»Ð¾ Ð²Ñ‹Ð±Ñ€Ð°Ð½Ð¾
+edit_speed_change, Изменить Speed Change
+speed_change_speed, Скорость
+layer, Слой
+edit_event,　Изменить событие
+beat, Бит
+lane, Полоса
+width, Ширина
+advanced, Продвинутое
+note_properties_note, Характеристики ноты
+note_properties_speed_change, Характеристики Speed Changes
+note_properties_hold_note, Характеристики холд ноты
+note_properties_not_selected, Никаких нот или Speed Change не было выбрано
 note_properties_many_hold_notes,More than one hold note is selected
-translated_by, ÐŸÐµÑ€ÐµÐ²Ð¾Ð´ Ð¾Ñ‚: %s
-zoom_tooltip, Ctrl-ÐºÐ»Ð¸Ðº Ñ‡Ñ‚Ð¾Ð±Ñ‹ Ð¸Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸Ðµ
+translated_by, Перевод от: %s
+zoom_tooltip, Ctrl-клик чтобы изменить значение
 shorten_early_window,Shorten Early Window
 perfect,Perfect
 great,Great
 good,Good
 
-# preset manager / Ð¼ÐµÐ½ÐµÐ´Ð¶ÐµÑ€ Ð¿Ñ€ÐµÑÐµÑ‚Ð¾Ð²
-presets, ÐŸÑ€ÐµÑÐµÑ‚Ñ‹
-no_presets, ÐÐµÑ‚ Ð´Ð¾ÑÑ‚ÑƒÐ¿Ð½Ñ‹Ñ… Ð¿Ñ€ÐµÑÐµÑ‚Ð¾Ð²
-name, Ð˜Ð¼Ñ
-description, ÐžÐ¿Ð¸ÑÐ°Ð½Ð¸Ðµ
-create_preset, Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ Ð¿Ñ€ÐµÑÐµÑ‚
-search, ÐŸÐ¾Ð¸ÑÐº...
-confirm, ÐŸÐ¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ
+# preset manager / менеджер пресетов
+presets, Пресеты
+no_presets, Нет доступных пресетов
+name, Имя
+description, Описание
+create_preset, Создать пресет
+search, Поиск...
+confirm, Подтвердить
 
-# layer manager / Ð¼ÐµÐ½ÐµÐ´Ð¶ÐµÑ€ ÑÐ»Ð¾Ñ‘Ð²
-layers, Ð¡Ð»Ð¾Ð¹
-name, Ð˜Ð¼Ñ
+# layer manager / менеджер слоёв
+layers, Слой
+name, Имя
 note_speed,Note speed
-create_layer, Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ ÑÐ»Ð¾Ð¹
-confirm, ÐŸÐ¾Ð´Ñ‚Ð²ÐµÑ€Ð´Ð¸Ñ‚ÑŒ
-show_all_layers, ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð²ÑÐµ ÑÐ»Ð¾Ð¸
+create_layer, Создать слой
+confirm, Подтвердить
+show_all_layers, Показать все слои
 layer_properties,Layer Properties
-layer_up, ÐŸÐµÑ€ÐµÐ´Ð²Ð¸Ð½ÑƒÑ‚ÑŒ Ð²Ð²ÐµÑ€Ñ…
-layer_down, ÐŸÐµÑ€ÐµÐ´Ð²Ð¸Ð½ÑƒÑ‚ÑŒ Ð²Ð½Ð¸Ð·
-layer_merge, Ð¡Ð¾ÐµÐ´Ð¸Ð½Ð¸Ñ‚ÑŒ ÑÐ»Ð¾Ð¹
-layer_delete, Ð£Ð´Ð°Ð»Ð¸Ñ‚ÑŒ ÑÐ»Ð¾Ð¹
-layer_hide, Ð¡Ð¿Ñ€ÑÑ‚Ð°Ñ‚ÑŒ ÑÐ»Ð¾Ð¹
-layer_show, ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ ÑÐ»Ð¾Ð¹
+layer_up, Передвинуть вверх
+layer_down, Передвинуть вниз
+layer_merge, Соединить слой
+layer_delete, Удалить слой
+layer_hide, Спрятать слой
+layer_show, Показать слой
 
-# waypoint manager / Ð¼ÐµÐ½ÐµÐ´Ð¶ÐµÑ€ Ð¼ÐµÑ‚Ð¾Ðº
-waypoints, ÐœÐµÑ‚ÐºÐ¸
-create_waypoint, Ð¡Ð¾Ð·Ð´Ð°Ñ‚ÑŒ Ð¼ÐµÑ‚ÐºÑƒ
-edit_waypoint, Ð˜Ð·Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð¼ÐµÑ‚ÐºÑƒ
-waypoint_name, Ð˜Ð¼Ñ
+# waypoint manager / менеджер меток
+waypoints, Метки
+create_waypoint, Создать метку
+edit_waypoint, Изменить метку
+waypoint_name, Имя
 
-# commands / ÐºÐ¾Ð¼Ð°Ð½Ð´Ñ‹
-action, Ð”ÐµÐ¹ÑÑ‚Ð²Ð¸Ðµ
-keys, Ð˜ÐºÐ¾Ð½ÐºÐ¸
-add, Ð”Ð¾Ð±Ð°Ð²Ð¸Ñ‚ÑŒ
-cmd_key_listen, ÐžÐ¶Ð¸Ð´Ð°Ð½Ð¸Ðµ Ð²Ð²Ð¾Ð´Ð°...
-new_chart, ÐÐ¾Ð²Ñ‹Ð¹ Ñ‡Ð°Ñ€Ñ‚
-toggle_playback, ÐÐ°Ñ‡Ð°Ñ‚ÑŒ/ÐžÑÑ‚Ð°Ð½Ð¾Ð²Ð¸Ñ‚ÑŒ
-cancel_paste, ÐžÑ‚Ð¼ÐµÐ½Ð¸Ñ‚ÑŒ Ð²ÑÑ‚Ð°Ð²ÐºÑƒ
-stop, Ð¡Ñ‚Ð¾Ð¿
-previous_tick, ÐŸÑ€Ð¾ÑˆÐ»Ñ‹Ð¹ Ñ‚Ð¸Ðº
-next_tick, Ð¡Ð»ÐµÐ´ÑƒÑŽÑ‰Ð¸Ð¹ Ñ‚Ð¸Ðº
-timeline_select, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½ - Ð’Ñ‹Ð±Ñ€Ð°Ñ‚ÑŒ
-timeline_tap, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½ - Ð’ÑÑ‚Ð°Ð²ÑŒÑ‚Ðµ Ð½Ð¾Ñ‚Ñƒ
-timeline_hold, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½ - Ð’ÑÑ‚Ð°Ð²ÑŒÑ‚Ðµ Ñ…Ð¾Ð»Ð´
-timeline_hold_step, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½ - Ð’ÑÑ‚Ð°Ð²ÑŒÑ‚Ðµ Ñ…Ð¾Ð»Ð´ Ñ‚Ð¸Ðº
+# commands / команды
+action, Действие
+keys, Иконки
+add, Добавить
+cmd_key_listen, Ожидание ввода...
+new_chart, Новый чарт
+toggle_playback, Начать/Остановить
+cancel_paste, Отменить вставку
+stop, Стоп
+previous_tick, Прошлый тик
+next_tick, Следующий тик
+timeline_select, Таймлайн - Выбрать
+timeline_tap, Таймлайн - Вставьте ноту
+timeline_hold, Таймлайн - Вставьте холд
+timeline_hold_step, Таймлайн - Вставьте холд тик
 timeline_flick_left,Timeline - Insert Flick Left
 timeline_flick_right,Timeline - Insert Flick Right
 timeline_flick_up,Timeline - Insert Flick Up
 timeline_flick_down,Timeline - Insert Flick Down
-timeline_bpm, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½ - Ð’ÑÑ‚Ð°Ð²ÑŒÑ‚Ðµ BPM
-timeline_time_signature, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½ - Ð’ÑÑ‚Ð°Ð²ÑŒÑ‚Ðµ Ð¾Ñ‚Ð¼ÐµÑ‚ÐºÑƒ Ð²Ñ€ÐµÐ¼ÐµÐ½Ð¸
-timeline_speed_change, Ð¢Ð°Ð¹Ð¼Ð»Ð°Ð¹Ð½ - Ð’ÑÑ‚Ð°Ð²ÑŒÑ‚Ðµ Speed
+timeline_bpm, Таймлайн - Вставьте BPM
+timeline_time_signature, Таймлайн - Вставьте отметку времени
+timeline_speed_change, Таймлайн - Вставьте Speed
 make_flick_left,Timeline - Make note a flick left
 make_flick_right,Timeline - Make note a flick right
 make_flick_up,Timeline - Make note a flick up
@@ -279,13 +279,13 @@ speed_change_bi,Increase speed change by 1
 speed_change_bd,Decrease speed change by 1
 speed_change_si,Increase speed change by 0.1
 speed_change_sd,Decrease speed change by 0.1
-zoom_in, ÐŸÑ€Ð¸Ð±Ð»Ð¸Ð·Ð¸Ñ‚ÑŒ
-zoom_out, ÐžÑ‚Ð´Ð°Ð»Ð¸Ñ‚ÑŒ
-toggle_show_all_layers,ÐŸÐ¾ÐºÐ°Ð·Ð°Ñ‚ÑŒ Ð²ÑÐµ ÑÐ»Ð¾Ð¸
-quantize,ÐšÐ²Ð°Ð½Ñ‚Ð¾Ð²Ð°Ð½Ð¸Ðµ
-estimate_bpm,ÐžÑ†ÐµÐ½Ð¸Ñ‚ÑŒ BPM
-theoretical_bpm,Ð¢ÐµÐ¾Ñ€ÐµÑ‚Ð¸Ñ‡ÐµÑÐºÐ¸Ð¹ BPM
-beats,Ð”Ð¾Ð»Ð¸
+zoom_in, Приблизить
+zoom_out, Отдалить
+toggle_show_all_layers,Показать все слои
+quantize,Квантование
+estimate_bpm,Оценить BPM
+theoretical_bpm,Теоретический BPM
+beats,Доли
 speed_changes_only,Speed Changes
 time_skips,Timeskips
 note_hiders,Note Hiders

@@ -1,89 +1,89 @@
 # code: vi
 # key, value
 
-language_name, Tiáº¿ng Viá»‡t
+language_name, Tiếng Việt
 translator,N/A
 
 # menu bar
 file,File
-new,Má»›i
-open,Má»Ÿ
-open_recent,Má»Ÿ tá»‡p gáº§n Ä‘Ã¢y
-clear,XÃ³a
-save,LÆ°u
-save_as,LÆ°u nhÆ°
-exit,ThoÃ¡t
-edit,Sá»­a
-undo,HoÃ n tÃ¡c
-redo,LÃ m láº¡i
-select_all,Chá»n táº¥t cáº£
+new,Mới
+open,Mở
+open_recent,Mở tệp gần đây
+clear,Xóa
+save,Lưu
+save_as,Lưu như
+exit,Thoát
+edit,Sửa
+undo,Hoàn tác
+redo,Làm lại
+select_all,Chọn tất cả
 view,Xem
-settings,CÃ i Ä‘áº·t
-window,Cá»­a sá»•
+settings,Cài đặt
+window,Cửa sổ
 vsync,VSync
-show_fps,Hiá»‡n FPS
+show_fps,Hiện FPS
 debug,Debug
-create_auto_save,Táº¡o tá»± Ä‘á»™ng sao lÆ°u
-help,Trá»£ giÃºp
+create_auto_save,Tạo tự động sao lưu
+help,Trợ giúp
 about,About
 
 # dialogs
-file_not_found,File khÃ´ng Ä‘Æ°á»£c tÃ¬m tháº¥y
+file_not_found,File không được tìm thấy
 file_not_found_msg1,File
-file_not_found_msg2,khÃ´ng Ä‘Æ°á»£c tÃ¬m tháº¥y
-remove_recent_file_not_found,Báº¡n cÃ³ muá»‘n xÃ³a khá»i danh sÃ¡ch file gáº§n Ä‘Ã¢y khÃ´ng?
-yes,CÃ³
-no,KhÃ´ng
-unsaved_changes,Thay Ä‘á»•i chÆ°a Ä‘Æ°á»£c lÆ°u
-ask_save,Báº¡n cÃ³ muá»‘n thay Ä‘á»•i gáº§n Ä‘Ã¢y khÃ´ng?
-warn_unsaved,Báº¥t kÃ¬ thay Ä‘á»•i chÆ°a lÆ°u sáº½ bá»‹ máº¥t.
-save_changes,LÆ°u thay Ä‘á»•i
-discard_changes,Há»§y bá» thay Ä‘á»•i
+file_not_found_msg2,không được tìm thấy
+remove_recent_file_not_found,Bạn có muốn xóa khỏi danh sách file gần đây không?
+yes,Có
+no,Không
+unsaved_changes,Thay đổi chưa được lưu
+ask_save,Bạn có muốn thay đổi gần đây không?
+warn_unsaved,Bất kì thay đổi chưa lưu sẽ bị mất.
+save_changes,Lưu thay đổi
+discard_changes,Hủy bỏ thay đổi
 score_file,Score file
-error,Lá»—i
-error_load_score_file,Má»™t lá»—i Ä‘Ã£ xuáº¥t hiá»‡n khi Ä‘ang Ä‘á»c score file
-error_load_music_file,KhÃ´ng thá»ƒ má»Ÿ file nháº¡c
-cancel,Há»§y
+error,Lỗi
+error_load_score_file,Một lỗi đã xuất hiện khi đang đọc score file
+error_load_music_file,Không thể mở file nhạc
+cancel,Hủy
 general,Chung
 key_config,Key Config
-language,NgÃ´n ngá»¯
-auto,Tá»± Ä‘á»™ng
-auto_save,Tá»± Ä‘á»™ng lÆ°u
-auto_save_enable,Tá»± Ä‘á»™ng lÆ°u Ä‘Æ°á»£c báº­t
-auto_save_interval,Tá»± Ä‘á»™ng lÆ°u sau (phÃºt)
-auto_save_count,Sá»‘ láº§n lÆ°u tá»‘i Ä‘a
-accent_color,MÃ u chá»§ Ä‘áº¡o
-accent_color_help,Chá»n má»™t mÃ u chá»§ Ä‘áº¡o Ä‘á»ƒ Ã¡p dá»¥ng. Ã” Ä‘áº§u tiÃªn cÃ³ thá»ƒ chá»‰nh sá»­a tá»« báº£ng mÃ u phÃ­a dÆ°á»›i
-select_accent_color,Chá»n má»™t mÃ u chá»§ Ä‘áº¡o.
+language,Ngôn ngữ
+auto,Tự động
+auto_save,Tự động lưu
+auto_save_enable,Tự động lưu được bật
+auto_save_interval,Tự động lưu sau (phút)
+auto_save_count,Số lần lưu tối đa
+accent_color,Màu chủ đạo
+accent_color_help,Chọn một màu chủ đạo để áp dụng. Ô đầu tiên có thể chỉnh sửa từ bảng màu phía dưới
+select_accent_color,Chọn một màu chủ đạo.
 select_lane_color,Select a lane color.
 select_sublane_color,Select a sublane color.
 select_mainlane_color,Select a main lane color.
 select_measure_and_beat_color,Select a measure/beat color.
 select_divider_color,Select a divider color.
 select_waveform_color,Select a waveform color.
-display_mode,Cháº¿ Ä‘á»™ hiá»ƒn thá»‹
-theme,Chá»§ Ä‘á»
-base_theme,CÆ¡ báº£n
-theme_light,SÃ¡ng
-theme_dark,Tá»‘i
-custom_color,MÃ u tá»± chá»n
+display_mode,Chế độ hiển thị
+theme,Chủ đề
+base_theme,Cơ bản
+theme_light,Sáng
+theme_dark,Tối
+custom_color,Màu tự chọn
 timeline,Timeline
-match_notes_size_to_timeline,Káº¿t há»£p kÃ­ch thÆ°á»›c note vá»›i Ä‘á»™ rá»™ng cá»§a timeline
-lane_width,Äá»™ rá»™ng lane
-notes_height,Äá»™ cao cá»§a note
-scrolling,Cuá»™n
-scroll_speed_normal,Tá»‘c Ä‘á»™ cuá»™n
-scroll_speed_shift,Tá»‘c Ä‘á»™ cuá»™n (Shift)
-use_smooth_scroll,Sá»­ dá»¥ng Smooth Scrolling
-smooth_scroll_time,Thá»i gian Smooth Scrolling
-return_to_last_tick,Quay láº¡i tick cuá»‘i khi dá»«ng
+match_notes_size_to_timeline,Kết hợp kích thước note với độ rộng của timeline
+lane_width,Độ rộng lane
+notes_height,Độ cao của note
+scrolling,Cuộn
+scroll_speed_normal,Tốc độ cuộn
+scroll_speed_shift,Tốc độ cuộn (Shift)
+use_smooth_scroll,Sử dụng Smooth Scrolling
+smooth_scroll_time,Thời gian Smooth Scrolling
+return_to_last_tick,Quay lại tick cuối khi dừng
 cursor_auto_scroll,Cursor Auto Scroll
 cursor_auto_scroll_amount,Cursor Auto Scroll Percentage From Timeline
-background,HÃ¬nh ná»n
-background_image,áº¢nh hÃ¬nh ná»n
-draw_background,Váº½ áº£nh hÃ¬nh ná»n
-background_brightnes,Äá»™ sÃ¡ng hÃ¬nh ná»n
-lanes_opacity,Äá»™ má» Ä‘á»¥c cá»§a lane
+background,Hình nền
+background_image,Ảnh hình nền
+draw_background,Vẽ ảnh hình nền
+background_brightnes,Độ sáng hình nền
+lanes_opacity,Độ mờ đục của lane
 waveform_opacity,Waveform Opacity
 video,Video
 notes_se,Notes SE
@@ -96,11 +96,11 @@ hold_mid_npm_weight,Mid Ticks Difficulty Weight
 translation_by,Translation by %s
 
 # score editor
-options,CÃ i Ä‘áº·t
-chart_properties,ThÃ´ng tin Chart
-note_properties,ThÃ´ng tin Note
+options,Cài đặt
+chart_properties,Thông tin Chart
+note_properties,Thông tin Note
 notes_timeline,Notes Timeline
-select,Chá»n
+select,Chọn
 tap,Tap
 hold_start,Hold
 hold_step,Hold Mid
@@ -111,24 +111,24 @@ flick_left,Flick Left
 flick_right,Flick Right
 bpm,BPM
 time_signature,Time Signature
-none,KhÃ´ng
-default,Theo con trá» chuá»™t
-left,TrÃ¡i
-right,Pháº£i
+none,Không
+default,Theo con trỏ chuột
+left,Trái
+right,Phải
 up,Up
 down,Down
-normal,BÃ¬nh thÆ°á»ng
+normal,Bình thường
 hidden,Hidden
 skip,Skip
 linear,Linear
-delete,XÃ³a
-copy,Sao chÃ©p
-cut,Cáº¯t
-paste,DÃ¡n
-flip_paste,DÃ¡n vÃ  láº­t ngÆ°á»£c
-duplicate,NhÃ¢n báº£n
-flip_duplicate,NhÃ¢n báº£n vÃ  láº­t ngÆ°á»£c
-flip,Láº­t ngÆ°á»£c
+delete,Xóa
+copy,Sao chép
+cut,Cắt
+paste,Dán
+flip_paste,Dán và lật ngược
+duplicate,Nhân bản
+flip_duplicate,Nhân bản và lật ngược
+flip,Lật ngược
 mirror,Mirror
 clamp,Clamp
 spread,Spread
@@ -137,71 +137,71 @@ group,Group
 ungroup,Ungroup
 double_bpm,Double BPM/Stretch Timeline
 halve_bpm,Halve BPM/Compress Timeline
-shrink_down,Co xuá»‘ng
-shrink_up,Co lÃªn
-connect_holds,Ná»‘i Holds
-split_hold,TÃ¡ch Hold
-lerp_speed_changes,ThÃªm Speed Changes
-repeat_hold_mids,Láº·p Hold Mids
-flick_type,Loáº¡i Flick
-hold_type,Loáº¡i Hold
+shrink_down,Co xuống
+shrink_up,Co lên
+connect_holds,Nối Holds
+split_hold,Tách Hold
+lerp_speed_changes,Thêm Speed Changes
+repeat_hold_mids,Lặp Hold Mids
+flick_type,Loại Flick
+hold_type,Loại Hold
 metadata,Metadata
-title,TiÃªu Ä‘á»
+title,Tiêu đề
 designer,Designer
-artist,Nghá»‡ sÄ©
+artist,Nghệ sĩ
 jacket,Jacket
 audio,Audio
-music_file,File nháº¡c
-music_offset,Offset nháº¡c
-volume_master,Ã‚m thanh tá»•ng
-volume_bgm,Nháº¡c
-volume_se,Hiá»‡u á»©ng
+music_file,File nhạc
+music_offset,Offset nhạc
+volume_master,Âm thanh tổng
+volume_bgm,Nhạc
+volume_se,Hiệu ứng
 life,Hitpoints
-statistics,ThÃ´ng sá»‘
+statistics,Thông số
 taps,Taps
 flicks,Flicks
 holds,Holds
 steps,Steps
-total,Tá»•ng
+total,Tổng
 combo,Combo
 notes_per_minute,Notes per Minute
 notes_per_second,Notes per Second
 average_difficulty,Average Difficulty
 hardest_segment,Hardest Segment
 easiest_segment,Easiest Segment
-goto_measure,Äi Ä‘áº¿n Measure
+goto_measure,Đi đến Measure
 division,%d Division
 division_affix,%d Division
-custom,Tá»± chá»‰nh 
-custom_division,Tá»± chá»‰nh Division
+custom,Tự chỉnh 
+custom_division,Tự chỉnh Division
 snap_mode,Snapping
 snap_mode_relative,Relative Snap
 snap_mode_absolute,Absolute Snap
 snap_mode_individual_absolute,Individual Absolute Snap
 zoom,Zoom
-show_step_outlines,Hiá»‡n Step Outlines
-draw_waveform,Hiá»‡n Waveform
+show_step_outlines,Hiện Step Outlines
+draw_waveform,Hiện Waveform
 draw_hitboxes,Show Timing And Hitbox For Selected Notes
 draw_note_overlap_glow,Highlight Overlapping Notes
-edit_bpm,Chá»‰nh sá»­ Tempo
+edit_bpm,Chỉnh sử Tempo
 tick,Tick
-remove,XÃ³a
-edit_time_signature,Sá»­a Time Signature
+remove,Xóa
+edit_time_signature,Sửa Time Signature
 measure,Measure
 speed_change,Speed Change
 speed_changes,Speed Changes
-edit_speed_change,Chá»‰nh sá»­a Speed Change
-speed_change_speed,Tá»‘c Ä‘á»™
+edit_speed_change,Chỉnh sửa Speed Change
+speed_change_speed,Tốc độ
 layer,Layer
-edit_event,Chá»‰nh sá»­a Event
-beat,Nhá»‹p
+edit_event,Chỉnh sửa Event
+beat,Nhịp
 lane,Lane
-width,Äá»™ rá»™ng
-advanced,NÃ¢ng cao
-note_properties_note,ThÃ´ng tin note
-note_properties_speed_change,ThÃ´ng tin Speed Changes
-note_properties_hold_note,ThÃ´ng tin Hold Notes
-note_properties_not_selected,KhÃ´ng cÃ³ note hoáº·c speed changes nÃ o Ä‘Æ°á»£c chá»n
+width,Độ rộng
+advanced,Nâng cao
+note_properties_note,Thông tin note
+note_properties_speed_change,Thông tin Speed Changes
+note_properties_hold_note,Thông tin Hold Notes
+note_properties_not_selected,Không có note hoặc speed changes nào được chọn
 note_properties_many_hold_notes,More than one hold note is selected
 translated_by,Translated by: %s
 zoom_tooltip,Ctrl-click to edit value
@@ -212,56 +212,56 @@ good,Good
 
 # preset manager
 presets,Presets
-no_presets,KhÃ´ng cÃ³ Preset nÃ o cÃ³ sáºµn
-name,TÃªn
-description,MÃ´ táº£
-create_preset,Táº¡o Preset
-search,TÃ¬m kiáº¿m...
-confirm,XÃ¡c nháº­n
+no_presets,Không có Preset nào có sẵn
+name,Tên
+description,Mô tả
+create_preset,Tạo Preset
+search,Tìm kiếm...
+confirm,Xác nhận
 
 # layer manager
 layers,Layers
-name,TÃªn
+name,Tên
 note_speed,Note speed
-create_layer,Táº¡o Layer
-confirm,XÃ¡c nháº­n
-show_all_layers,Hiá»‡n táº¥t cáº£ Layer
+create_layer,Tạo Layer
+confirm,Xác nhận
+show_all_layers,Hiện tất cả Layer
 layer_properties,Layer Properties
-layer_up,Chuyá»ƒn lÃªn trÃªn
-layer_down,Chuyá»ƒn xuá»‘ng dÆ°á»›i
-layer_merge,Há»£p láº¡i Layer
-layer_delete,XÃ³a Layer
+layer_up,Chuyển lên trên
+layer_down,Chuyển xuống dưới
+layer_merge,Hợp lại Layer
+layer_delete,Xóa Layer
 layer_hide,Hide Layer
 layer_show,Show Layer
 
 # waypoint manager
 waypoints,Waypoints
-create_waypoint,Táº¡o Waypoint
-edit_waypoint,Sá»­a Waypoint
-waypoint_name,TÃªn
+create_waypoint,Tạo Waypoint
+edit_waypoint,Sửa Waypoint
+waypoint_name,Tên
 
 # commands
-action,HÃ nh Ä‘á»™ng
-keys,PhÃ­m
-add,Táº¡o
-cmd_key_listen,Äang chá» tÃ­n hiá»‡u Ä‘áº§u vÃ o...
-new_chart,Chart má»›i
-toggle_playback,PhÃ¡t / Dá»«ng
-cancel_paste,Há»§y dÃ¡n
-stop,Dá»«ng
-previous_tick,Tick trÆ°á»›c
-next_tick,Tick tiáº¿p theo
-timeline_select,Timeline - Chá»n
-timeline_tap,Timeline - ChÃ¨n Tap
-timeline_hold,Timeline - ChÃ¨n Hold
-timeline_hold_step,Timeline - ChÃ¨n Hold Mid
+action,Hành động
+keys,Phím
+add,Tạo
+cmd_key_listen,Đang chờ tín hiệu đầu vào...
+new_chart,Chart mới
+toggle_playback,Phát / Dừng
+cancel_paste,Hủy dán
+stop,Dừng
+previous_tick,Tick trước
+next_tick,Tick tiếp theo
+timeline_select,Timeline - Chọn
+timeline_tap,Timeline - Chèn Tap
+timeline_hold,Timeline - Chèn Hold
+timeline_hold_step,Timeline - Chèn Hold Mid
 timeline_flick_left,Timeline - Insert Flick Left
 timeline_flick_right,Timeline - Insert Flick Right
 timeline_flick_up,Timeline - Insert Flick Up
 timeline_flick_down,Timeline - Insert Flick Down
-timeline_bpm,Timeline - ChÃ¨n BPM
-timeline_time_signature,Timeline - ChÃ¨n Time Signature
-timeline_speed_change,Timeline - ChÃ¨n Speed Change
+timeline_bpm,Timeline - Chèn BPM
+timeline_time_signature,Timeline - Chèn Time Signature
+timeline_speed_change,Timeline - Chèn Speed Change
 make_flick_left,Timeline - Make note a flick left
 make_flick_right,Timeline - Make note a flick right
 make_flick_up,Timeline - Make note a flick up
@@ -279,13 +279,13 @@ speed_change_bi,Increase speed change by 1
 speed_change_bd,Decrease speed change by 1
 speed_change_si,Increase speed change by 0.1
 speed_change_sd,Decrease speed change by 0.1
-zoom_in,PhÃ³ng to
-zoom_out,Thu nhá»
-toggle_show_all_layers,Hiá»‡n táº¥t cáº£ Layer
-quantize,LÆ°á»£ng tá»­ hÃ³a
-estimate_bpm,Æ¯á»›c tÃ­nh BPM
-theoretical_bpm,BPM lÃ½ thuyáº¿t
-beats,PhÃ¡ch
+zoom_in,Phóng to
+zoom_out,Thu nhỏ
+toggle_show_all_layers,Hiện tất cả Layer
+quantize,Lượng tử hóa
+estimate_bpm,Ước tính BPM
+theoretical_bpm,BPM lý thuyết
+beats,Phách
 speed_changes_only,Speed Changes
 time_skips,Timeskips
 note_hiders,Note Hiders

@@ -245,19 +245,19 @@ namespace MikuMikuWorld
 		const auto normal_non_flick_mids = std::ranges::count_if(score.notes, [](const auto &n)
 		{
 			const Note &note = n.second;
-			return note.getType() == NoteType::HoldMid && note.getStepType() == HoldStepType::Normal;
+			return note.getType() == NoteType::HoldMid && note.getStepType() != HoldStepType::Hidden;
 		});
 
 		const auto normal_non_flick_mids_from_start = std::ranges::count_if(score.notes, [cursorTick](const auto &n)
 		{
 			const Note &note = n.second;
-			return note.getType() == NoteType::HoldMid && note.getStepType() == HoldStepType::Normal && note.tick <= cursorTick;
+			return note.getType() == NoteType::HoldMid && note.getStepType() != HoldStepType::Hidden && note.tick <= cursorTick;
 		});
 
 		const auto normal_non_flick_mids_in_segment = std::ranges::count_if(score.notes, [lowerWaypointTick, upperWaypointTick](const auto &n)
 		{
 			const Note &note = n.second;
-			return note.getType() == NoteType::HoldMid && note.getStepType() == HoldStepType::Normal &&
+			return note.getType() == NoteType::HoldMid && note.getStepType() != HoldStepType::Hidden &&
 				note.tick >= lowerWaypointTick && note.tick < upperWaypointTick;
 		});
 
@@ -446,7 +446,7 @@ namespace MikuMikuWorld
 				}
 				const auto &holdNote = score.holdNotes.at(holdID);
 				const auto holdStep = std::ranges::find(holdNote.steps, note.ID, &HoldStep::ID);
-				return holdStep != holdNote.steps.cend() ? holdStep->step_type == HoldStepType::Normal : false;
+				return holdStep != holdNote.steps.cend() ? holdStep->step_type != HoldStepType::Hidden : false;
 			});
 
 			const auto segmentCombo = std::ranges::count_if(score.notes, [&extendedWaypoints, &score, i](const auto &n)
